@@ -46,6 +46,23 @@ ENCABULATOR_PYTHON=/path/to/encabulator/venv/bin/python ENC_TRANSCRIPT=my_calls.
 
 Each script writes its results JSON into its problem folder. Compare it with the committed copy using `git diff`.
 
+## Round 2
+
+[`round-2/`](round-2) begins with a close study of the Encabulator, written up in
+[`round-2/ENCABULATOR_AUDIT.md`](round-2/ENCABULATOR_AUDIT.md). It then attacks the problems again, feeding round 1's
+certificates back in.
+
+Headline results:
+
+- **H1 reaches L4.** There is a universal Lean 4 proof on Menet's GraphLie library, with 0 `sorry` and only the allowed
+  axioms.
+- **H4 is fully classified.** G4-B is proved rigid by a new theorem: a threshold graph forces every F₃-trivial ℤ-form
+  to be standard. G4-A, G4-C and G4-D are not rigid.
+- **H2 and H3 are re-certified.** The Encabulator builds the flattenings itself, and the H3 replay needs about 6× fewer
+  calls.
+
+See [`round-2/README.md`](round-2/README.md).
+
 ## Licence
 
 Apache License 2.0; see `LICENSE`. This covers the repository's own content: the scripts, results, call logs and

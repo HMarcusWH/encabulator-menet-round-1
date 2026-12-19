@@ -1,0 +1,808 @@
+{
+ "rule14": {
+  "isError": false,
+  "result": {
+   "group": "rule14",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "CA.lean": "ddaffe7b6d0ad5cf20d058be50e788fe3d7813736ba7169f62677acf1ac0149c",
+    "Relax.lean": "b6d13cb0ec6dddb205dea653099b34987325bd1760ea76949a250f7bc8c53ef1",
+    "Comparison.lean": "48e6ee0cfb1835ea4a224d0b639e298662326815cd4bd4cfd635596c2132af33",
+    "Segments.lean": "e0460ab236387595913297ad523bbebf4b673d260acf6be97ae239f680440d12",
+    "Counts.lean": "5566ce23b353745677b45de651bbe0b6ac6a28b63930d49e7189ff0040cb4914",
+    "Reduction.lean": "6c3ce1e1bf4e4829b6b3f7663c484af5e087a6ed839002e65a0a47226131c303",
+    "Bounds.lean": "e7bb56d8bc79c95592cb8a5d179ab66c4d15131a005463a3c734a39ad294927b",
+    "Improved.lean": "7baf65c87746dadf9171d0eb7638bab11588520c4e1104d16388983906b5f7b3",
+    "Obstruction.lean": "22b13ba987fbcb2c6e69c472a534299b3d3113760294bf632576b4e0e8231368",
+    "Optimize.lean": "ec92577a96f55216d649bb836c01d7d070740d5f1c13cb02800d9fb6515ecdc3",
+    "Variants.lean": "d0dea753bd902d8801d2ddf09449e720f5af379360cbff61bf1dbb34c24bc09b"
+   },
+   "axioms": {
+    "Stability.relax": [
+     "propext",
+     "Quot.sound"
+    ],
+    "Stability.compare8": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.critical": [
+     "propext",
+     "Quot.sound"
+    ],
+    "Stability.padded_bound": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.stability128": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.stability100": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.original": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.width_lower": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.local_global": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.budget_bound": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.stability58": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.stability_opt": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.one_length": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  }
+ },
+ "spectral": {
+  "isError": false,
+  "result": {
+   "group": "spectral",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "Gap.lean": "d5ece35f336aa12574ddf6ef21ed1b94b6d5c43760349586bda465328522ba19"
+   },
+   "axioms": {
+    "DifferenceGram.overlap_gap": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "DifferenceGram.two_site": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  }
+ },
+ "local": {
+  "isError": false,
+  "result": {
+   "group": "local",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "Local.lean": "5988fa13e33d77768296f1bf60c2ee8d6741476da11b92091b683e219d56148e"
+   },
+   "axioms": {
+    "Stability.coding": [],
+    "Stability.budget": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.cuts": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "Stability.obstruction": [
+     "propext",
+     "Quot.sound"
+    ]
+   }
+  }
+ },
+ "ring": {
+  "isError": false,
+  "result": {
+   "group": "ring",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "Ring.lean": "bcbf7bcce4e731d1998e14821fb98af92c5c41346514b9a6916d3cecc7685d9b"
+   },
+   "axioms": {
+    "Ring.conservation": [
+     "propext",
+     "Quot.sound"
+    ],
+    "Ring.output": [],
+    "Ring.maximality": []
+   }
+  }
+ },
+ "composition": {
+  "isError": false,
+  "result": {
+   "group": "composition",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "Proof.lean": "7aef1c0527e705d77c9d750a8ccbc1b5faf4c4eef84eb163d6889bb9420370f4"
+   },
+   "axioms": {
+    "EncabulatorComposition.noCycles": [],
+    "EncabulatorComposition.inheritsTransitiveAssumptions": [],
+    "EncabulatorComposition.conditionalSound": [],
+    "EncabulatorComposition.closedSound": []
+   }
+  }
+ },
+ "slot-sum": {
+  "isError": false,
+  "result": {
+   "group": "slot-sum",
+   "index": 0,
+   "status": "verified",
+   "kernel_checked": true,
+   "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+   "trust": 0,
+   "source_sha256": {
+    "Proof.lean": "46f8ec8566de35cca0c526f03bf5ef8124fb650ec1d403e49b25784afe14ee3a"
+   },
+   "axioms": {
+    "EncabulatorSlotSum.slotSumSound": [],
+    "EncabulatorSlotSum.mixFirstSound": [],
+    "EncabulatorSlotSum.stateSumSound": [],
+    "EncabulatorSlotSum.stateCheckSound": [],
+    "EncabulatorSlotSum.denseSplitSound": [],
+    "EncabulatorSlotSum.splitEnumerationSound": [],
+    "EncabulatorSlotSum.Trials.stateTrial": [],
+    "EncabulatorSlotSum.Trials.denseTrial": [],
+    "EncabulatorSlotSum.Trials.noncommutation": []
+   }
+  }
+ },
+ "_receipts": {
+  "isError": false,
+  "result": {
+   "status": "archive_only",
+   "kernel_checked": false,
+   "pins": {
+    "leanCompilerCommit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "mathlibExpectedCommit": "51e6992efd06126df61a496bebf8f49482a4e129",
+    "zetaCommit": "24895bed922d8a24ed8937c1cac56547260d4ddf"
+   },
+   "reports": {
+    "signed-gram": {
+     "id": "signed-gram",
+     "rule": "negativeQuadraticForm",
+     "source": {
+      "module": "Zeta23.ExceptionalZero.ProbeGramNegativity",
+      "blob": "ecc4b574a657c3e90331440a18cbfdefe32faa70",
+      "declarations": [
+       "Zeta23.ExceptionalZero.dotProduct_pairBlock_orthoWitness",
+       "Zeta23.ExceptionalZero.dotProduct_pairBlock_orthoWitness_neg"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "565b6f1a2e6f46fbcfdd01617287cc96540952e941c45b8fc69d2abbdf5134b3",
+     "goalSha256": "7d43c0f804aff0a4d23d4c86b7174dc27f267b8f4ac7b4bc33f1d2b7ef2d4d23",
+     "expectedSourceSha256": "92bcc4a94f904fdeef98ba44d9475d01e5c4d0a3a5eaaa72efb6596171290af9",
+     "consumerSourceSha256": "fb0e6f74ae8652346d1302b1e85864280104e54b7ed41a4bc164c9156ef5806c",
+     "kernelOutputSha256": "136210ccb4be5c44fa2affddc8a4fb47e62d39ff8915903ea52f651148d9a51b",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "shifted-factor": {
+     "id": "shifted-factor",
+     "rule": "positiveByShiftedFactor",
+     "source": {
+      "module": "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness",
+      "blob": "85ff4116044517fa16079b2eb07c25f130f3fbc5",
+      "declarations": [
+       "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness.posDef_of_shifted_factor"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "4a9e6adfb9bb6d6e54111471ee4b265fe7d3472b4425044f6ca4dee28be3d921",
+     "goalSha256": "4be75b6a1a79cfe7cda21cc11f45738643a5bb3233ef447a88d050136db4b652",
+     "expectedSourceSha256": "bbaf7aef36517f1266b1f30b18488050bcd3bcfede5fd5315927dd3d8d4d6e72",
+     "consumerSourceSha256": "e75a2128614f25ca15955d75df1cd7d6900e30042ad412f0bd0fa0e2649f5297",
+     "kernelOutputSha256": "136210ccb4be5c44fa2affddc8a4fb47e62d39ff8915903ea52f651148d9a51b",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "affine-quadratic": {
+     "id": "affine-quadratic",
+     "rule": "uniqueGlobalMinimum",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.dotProduct_mulVec"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorAffineQuadratic",
+      "theorem": "Encabulator.AffineQuadratic.strict_minimum",
+      "path": "companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean",
+      "sourceSha256": "bfe2f295921dfc75748812f10445a86c88522f7b8c4849d96ba5dc9326d82be3",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "c4e3ef90fdd496ed1f2100e3e4e5db5e0269967c5d34a1a09192f36ba404c3b5",
+     "goalSha256": "9b33922b1f7382bbe0178316aacabddf985e75b1d80bab383b6bdb1b95543a3c",
+     "expectedSourceSha256": "50b5ed2b37de5d1bf83d5370f642aa445771873995b21bccb4f77534c500cf7c",
+     "consumerSourceSha256": "9e0fce81f1a8e0bfbc66ed4c68a51496161549c06e3488374de64901509e210e",
+     "kernelOutputSha256": "0d3086443c46f429749db5e20eb77eb6b38ada936ca742f1e10223a1c19a3af8",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.AffineQuadratic.strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "linear-inconsistency": {
+     "id": "linear-inconsistency",
+     "rule": "linearInconsistency",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.dotProduct_mulVec"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorLinearSystem",
+      "theorem": "Encabulator.LinearSystem.inconsistent",
+      "path": "companions/proof-runtime/lean/EncabulatorLinearSystem.lean",
+      "sourceSha256": "bf474b701bc808820e6da39a36e963486c9f71162c012e2aeb001c202fd7f7c9",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "0810a4be4fd2ed7d1adfc98cddc798ccf322422366cb82c06deef208b46269df",
+     "goalSha256": "61862a5e8bb3e1dcbbc2600a18330546d14f5d2d3a7a461fb9c707c36f10325f",
+     "expectedSourceSha256": "4bfc557eb50f21aabc8636258b6812f3ce36a6214c6bac7ea53a4f8253215dfe",
+     "consumerSourceSha256": "8470ede1730f894d933d7dec6af39a83ac224a4df909a1bb29782ee7df7437dd",
+     "kernelOutputSha256": "6dd852864b97ee86cb5c07fcd07ea81bcd63107c0996d624dc8e60f7f0242a98",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.LinearSystem.inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "linear-program-infeasible": {
+     "id": "linear-program-infeasible",
+     "rule": "linearProgramCertificate",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.dotProduct_mulVec"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorLinearProgram",
+      "theorem": "Encabulator.LinearProgram.farkas_infeasible",
+      "path": "companions/proof-runtime/lean/EncabulatorLinearProgram.lean",
+      "sourceSha256": "dcd12d6f5c21fcbad7bdd7c743131241f9c0660c7f394c9937e179437fe0a465",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "0689f9fa34412630a5dcf89ac99bead66d8b3d1e83c329f130e0f912473dc991",
+     "goalSha256": "36c975dade7ebfbf502ed4faae88ed9aa3272724dcaeaf2ee3978654abf61e46",
+     "expectedSourceSha256": "95c8129832559c88a613d25edfc0e99f37f1962069cc7c8224f194fbd2d332d2",
+     "consumerSourceSha256": "df482d677cec766443e141fa9f8010d6494b4c7fed000982238e567869da7688",
+     "kernelOutputSha256": "557d4c1648001060953af9a160badb3157bfea275a29d77b296907ac06771d6d",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.LinearProgram.farkas_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "linear-program-optimal": {
+     "id": "linear-program-optimal",
+     "rule": "linearProgramCertificate",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.dotProduct_mulVec"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorLinearProgramBounds",
+      "theorem": "Encabulator.LinearProgramBounds.dual_bound",
+      "path": "companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean",
+      "sourceSha256": "77695ca562538157df65b0b733d005f5e137cd9ef42f39f59bc0ecb59d387a10",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "8d50d96463b46373fc6bcb20e09f4e9b6fc36ac9189fb51b13a1290e9a961569",
+     "goalSha256": "e1822a3c00d961de2d9a111f7b0234c8c07e92dad811fdb3e5b1b6609647aeea",
+     "expectedSourceSha256": "9d7f69262392391e1635bdeff7f0c3596da0a1587d7b575c6d162c6cc24b0dac",
+     "consumerSourceSha256": "e24c4a45074a0590a4f8761820f68b4f53e5af0132d46c181b00aecb7192be34",
+     "kernelOutputSha256": "9b44decff568f31183c6cb51424a00a8bb25770ac9b5c331049cc70f9bddca0d",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.LinearProgramBounds.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "linear-program-unbounded": {
+     "id": "linear-program-unbounded",
+     "rule": "linearProgramCertificate",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.mulVec_add",
+       "Matrix.mulVec_smul",
+       "dotProduct_add",
+       "dotProduct_smul"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorLinearProgramBounds",
+      "theorem": "Encabulator.LinearProgramBounds.unbounded_below",
+      "path": "companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean",
+      "sourceSha256": "77695ca562538157df65b0b733d005f5e137cd9ef42f39f59bc0ecb59d387a10",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "f2d87e767bddf827bac8457153c9b833a62483c815c417dbce284e17bec382fd",
+     "goalSha256": "7ff3ddd02b6223315ad0eb7ec7060c253f01f2e156a81037129abeb2a97a1fd0",
+     "expectedSourceSha256": "d1b7225a3b5406bc2eaa8b58bce0d827b9aa6529342033c31d24a55c9be1c4b1",
+     "consumerSourceSha256": "db786ec599aaeb255d4bf338faa357f94a1279c8d146bd0a76b97e19acbf67ff",
+     "kernelOutputSha256": "6bcea0822e904ee4d8063876508ada46602a4fd9e8e2e2ed962a2691ccb4da94",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.LinearProgramBounds.unbounded_below' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "positive-ldl": {
+     "id": "positive-ldl",
+     "rule": "positiveByLdl",
+     "source": {
+      "module": "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness",
+      "blob": "85ff4116044517fa16079b2eb07c25f130f3fbc5",
+      "declarations": [
+       "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness.quad"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorAffineQuadratic",
+      "theorem": "Encabulator.AffineQuadratic.positive_of_ldl",
+      "path": "companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean",
+      "sourceSha256": "bfe2f295921dfc75748812f10445a86c88522f7b8c4849d96ba5dc9326d82be3",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "b8deaae8de80583e66b071c8dc41532e20c7f17537245433f352777f8a31ed12",
+     "goalSha256": "4be75b6a1a79cfe7cda21cc11f45738643a5bb3233ef447a88d050136db4b652",
+     "expectedSourceSha256": "bbaf7aef36517f1266b1f30b18488050bcd3bcfede5fd5315927dd3d8d4d6e72",
+     "consumerSourceSha256": "01c64504d0a1aac193d5e71d02519c12c2b481e020d33bcb8fe70efc724e7574",
+     "kernelOutputSha256": "2c752b091e9ef11d7360ca3840772d9d10ded722411db6d50953fb698dd58a99",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.AffineQuadratic.positive_of_ldl' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "singular-schur": {
+     "id": "singular-schur",
+     "rule": "singularSchurWitness",
+     "source": {
+      "repo": "leanprover-community/mathlib4",
+      "module": "Mathlib.Data.Matrix.Mul",
+      "blob": "35e734e219e8e417d3d3569323aacfe9b2cd160f",
+      "declarations": [
+       "Matrix.dotProduct_mulVec"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorSingularSchur",
+      "theorem": "Encabulator.SingularSchur.resonant_energy",
+      "path": "companions/proof-runtime/lean/EncabulatorSingularSchur.lean",
+      "sourceSha256": "5d378001c963f623a3dea73e5c0b8c6ea50620c5feb398444dd7e5c20d3991cd",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "2cd67a2932d49e6d642ced0a53ae62cfa519f4255f2cd9c072a09d3618a759d7",
+     "goalSha256": "5242f136a941dc25c052c47c3eddd13e302d0818b9e346609bf1d08e7be20367",
+     "expectedSourceSha256": "cffa7b1d297289b7a19575810c1f6cba5bd506d79232ff7e40e363164f21703b",
+     "consumerSourceSha256": "a44db0caf173cc3d5f05ce018ac3ce685d4075372dc9d2eec1d66416aa223923",
+     "kernelOutputSha256": "08f4a53a156f64a16c263b5bd949f235719ad4efe6f9385883322d51e1736852",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.SingularSchur.resonant_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.predecessor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.coupling_checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "spectral-core-shift": {
+     "id": "spectral-core-shift",
+     "rule": "spectralCoreShift",
+     "source": {
+      "module": "Zeta23.OPICARound4.ArithmeticFrontier.SourceColumnCore",
+      "blob": "6b475df818c67d8f094cbda3dc6c7d129dfda282",
+      "declarations": [
+       "Zeta23.OPICARound4.ArithmeticFrontier.core_shift_certificate_of_columns"
+      ]
+     },
+     "bridge": {
+      "module": "EncabulatorSpectralCore",
+      "theorem": "Encabulator.SpectralCore.shift_bound",
+      "path": "companions/proof-runtime/lean/EncabulatorSpectralCore.lean",
+      "sourceSha256": "3c91c8bece230bed8beb36c6dc5f231418dd74f3c3d5bf8a8de15c3e1b2445ce",
+      "axioms": [
+       "Classical.choice",
+       "Quot.sound",
+       "propext"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "57079693f3e8767a52bef8e17f18e317ab2bbbddb43bda83231b7b92754ed848",
+     "goalSha256": "549381c8fb7f299757f77d597dacc8b1475149565edf4ebad92973a231d3be85",
+     "expectedSourceSha256": "59f32adc70269d5b970b030d0b11d2a2eca2fe51cc39a8295bab8fe75b409f85",
+     "consumerSourceSha256": "874d4466599b4c964a6735d2d3388d513a5798c6b25cf31f2a4d6b404c4c3fc8",
+     "kernelOutputSha256": "3be6ce7b40ba1275f07b78ab8c6b78b01d7bb57e91d86684217177433e9ca148",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'Encabulator.SpectralCore.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "stopping-cover": {
+     "id": "stopping-cover",
+     "rule": "stoppingCover",
+     "source": {
+      "module": "Zeta23.OPICARound6.PrimeFactorPaths.StoppingAlgebra",
+      "blob": "8cdd39daf327bf7b7e1f04df09d9c5e0c59710d2",
+      "declarations": [
+       "Zeta23.OPICARound6.PrimeFactorPaths.StoppingAlgebra.Observations.value_le_iff_cover"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "fa9c1c70e6e1a2903332cb75191be0976da1771eb83667e990589b917fa579f7",
+     "goalSha256": "1738f6ababe7d4fc84d1e78beb84dfb31c15f459fa2cc82d3898b2b254501a2f",
+     "expectedSourceSha256": "8bd5a660e77d399901be417d47d96adbf3398ad7dc74534f9d3999a1ba8eb043",
+     "consumerSourceSha256": "262edc68f79044ce6abea01e4607a2a923e2358b1f4b11ce25e731e71e62bc2f",
+     "kernelOutputSha256": "136210ccb4be5c44fa2affddc8a4fb47e62d39ff8915903ea52f651148d9a51b",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "strict-high-path": {
+     "id": "strict-high-path",
+     "rule": "strictHighPath",
+     "source": {
+      "module": "Zeta23.OPICARound6.PrimeFactorPaths.StoppingAlgebra",
+      "blob": "8cdd39daf327bf7b7e1f04df09d9c5e0c59710d2",
+      "declarations": [
+       "Zeta23.OPICARound6.PrimeFactorPaths.StoppingAlgebra.Observations.lt_value_iff_highPath"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "2d11c665a5d1923c58f4d69919d38ba31ee559659b69caad4a1551ee20be815b",
+     "goalSha256": "a8f1498d9e7441e16854da126b4bf417f6408588bb090832b215867f41c82d8b",
+     "expectedSourceSha256": "20d0670c49e9573e243ef1e8796dc1a711e564066d59c8a84abaf1e5fea25e6e",
+     "consumerSourceSha256": "9cfbed0c6d0e0782a914112197b413f501a294e79fc7c471fd52944f9152b54e",
+     "kernelOutputSha256": "136210ccb4be5c44fa2affddc8a4fb47e62d39ff8915903ea52f651148d9a51b",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "sum-of-squares": {
+     "id": "sum-of-squares",
+     "rule": "sumOfSquares",
+     "source": {
+      "module": "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness",
+      "blob": "85ff4116044517fa16079b2eb07c25f130f3fbc5",
+      "declarations": [
+       "Zeta23.OPICARound4.ArithmeticFrontier.FiniteCertificateSoundness.normSq_pos"
+      ]
+     },
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "proofSha256": "60c60301945999ef6b7aff74d98aaf4d056d6764aa3d614854af7b9aa19e90ba",
+     "goalSha256": "fc41fbf76e6b5882b89eef1dadb8c3834cf6b602ba67f97b026c8787d3712ae3",
+     "expectedSourceSha256": "8d71e18e7bd249c80ceb30450fbd0b2b47656a9e96ca0e6782b1b34c20618ecd",
+     "consumerSourceSha256": "586f6b1636e87a5dec1ae75ae6935fb5b1642070a3b617bd981c9547a0226d7d",
+     "kernelOutputSha256": "ba374301b2ba67513851ce63a2b07091e542e87da7d29f7e745736701772da82",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "EncabulatorConsumer.lean:17:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "signed-gram-checker-kernel": {
+     "id": "signed-gram",
+     "declaration": "EncabulatorConsumer.checked",
+     "expectedType": "EncabulatorExpected.Statement",
+     "acceptance": "EncabulatorConsumer.premiseAccepted",
+     "acceptanceMethod": "lean_kernel_decide",
+     "proofSha256": "565b6f1a2e6f46fbcfdd01617287cc96540952e941c45b8fc69d2abbdf5134b3",
+     "goalSha256": "7d43c0f804aff0a4d23d4c86b7174dc27f267b8f4ac7b4bc33f1d2b7ef2d4d23",
+     "expectedSourceSha256": "92bcc4a94f904fdeef98ba44d9475d01e5c4d0a3a5eaaa72efb6596171290af9",
+     "consumerSourceSha256": "1e3b09b78bffeb93c00f6c9187837da37f12e1079dd5ec7f7082a74dedb7515b",
+     "kernelOutputSha256": "f717a5ad0fc0104a2f1f1f9ce1ef5c7fe55ad8b1a1ba6c4b3482de0ef682093e",
+     "acceptanceAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "conclusionAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "report": "'EncabulatorConsumer.premiseAccepted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EncabulatorConsumer.checked' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "signed-gram-checker-soundness": {
+     "kernelOutputSha256": "452600f44386feac0d6266495b65fb0a177b21c3d96ddba858c32cd15885bbfe",
+     "declaration": "Encabulator.SignedGram.check_sound",
+     "report": "'Encabulator.SignedGram.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+   },
+   "registry": {
+    "schema": "encabulator.typed-rational-refinements.v1",
+    "modules": {
+     "PortableAffineCheck": [
+      [
+       "uniqueGlobalMinimum",
+       "Encabulator.PortableAffine.check",
+       "Encabulator.PortableAffine.check_sound"
+      ]
+     ],
+     "PortableSpectralCheck": [
+      [
+       "spectralCoreShift",
+       "Encabulator.PortableSpectral.check",
+       "Encabulator.PortableSpectral.check_sound"
+      ]
+     ],
+     "PortableLinearChecks": [
+      [
+       "linearInconsistency",
+       "Encabulator.PortableLinear.checkInconsistency",
+       "Encabulator.PortableLinear.inconsistency_sound"
+      ],
+      [
+       "linearProgramCertificate/infeasible",
+       "Encabulator.PortableLinear.checkFarkas",
+       "Encabulator.PortableLinear.farkas_sound"
+      ],
+      [
+       "linearProgramCertificate/optimal",
+       "Encabulator.PortableLinear.checkOptimal",
+       "Encabulator.PortableLinear.optimal_sound"
+      ],
+      [
+       "linearProgramCertificate/unbounded",
+       "Encabulator.PortableLinear.checkUnbounded",
+       "Encabulator.PortableLinear.unbounded_sound"
+      ]
+     ],
+     "PortableStoppingChecks": [
+      [
+       "stoppingCover",
+       "Encabulator.PortableStopping.checkCover",
+       "Encabulator.PortableStopping.cover_sound"
+      ],
+      [
+       "strictHighPath",
+       "Encabulator.PortableStopping.checkPath",
+       "Encabulator.PortableStopping.path_sound"
+      ]
+     ],
+     "PortableShiftedCheck": [
+      [
+       "positiveByShiftedFactor",
+       "Encabulator.PortableShifted.check",
+       "Encabulator.PortableShifted.check_sound"
+      ]
+     ],
+     "PortableLDLCheck": [
+      [
+       "positiveByLdl",
+       "Encabulator.PortableLDL.check",
+       "Encabulator.PortableLDL.check_sound"
+      ]
+     ],
+     "PortableSchurCheck": [
+      [
+       "singularSchurWitness",
+       "Encabulator.PortableSchur.check",
+       "Encabulator.PortableSchur.check_sound"
+      ]
+     ],
+     "PortableFilterCheck": [
+      [
+       "positiveRealFilterOptimum/flat",
+       "Encabulator.PortableFilter.check",
+       "Encabulator.PortableFilter.check_sound"
+      ]
+     ],
+     "PortableContactCheck": [
+      [
+       "positiveRealFilterOptimum/contacts",
+       "Encabulator.PortableFilter.checkContacts",
+       "Encabulator.PortableFilter.checkContacts_sound"
+      ]
+     ],
+     "PortableBernsteinCheck": [
+      [
+       "positiveRealFilterBoundsV1",
+       "Encabulator.PortableFilter.checkBounds",
+       "Encabulator.PortableFilter.checkBounds_sound"
+      ]
+     ],
+     "PortableToeplitzCheck": [
+      [
+       "positiveRealFilterOptimum/toeplitz",
+       "Encabulator.PortableFilter.checkToeplitz",
+       "Encabulator.PortableFilter.checkToeplitz_sound"
+      ]
+     ],
+     "PortableSOSCheck": [
+      [
+       "sumOfSquares",
+       "Encabulator.PortableSOS.check",
+       "Encabulator.PortableSOS.check_sound"
+      ]
+     ]
+    },
+    "controls": {
+     "PortableCheckerControls": [
+      "Encabulator.PortableControls.linearControls",
+      "Encabulator.PortableControls.treeControls",
+      "Encabulator.PortableControls.shiftedControls",
+      "Encabulator.PortableControls.ldlControls",
+      "Encabulator.PortableControls.schurControls",
+      "Encabulator.PortableControls.sosControls"
+     ],
+     "PortableFilterControls": [
+      "Encabulator.PortableFilterControls.controls"
+     ],
+     "PortableFilterChunks": [
+      "Encabulator.PortableFilter.block_sound",
+      "Encabulator.PortableFilter.joinBlocks_sound",
+      "Encabulator.PortableFilter.closeContacts_sound"
+     ],
+     "PortableBoundaryControls": [
+      "Encabulator.PortableBoundaryControls.contactControls",
+      "Encabulator.PortableBoundaryControls.boundControls"
+     ],
+     "PortableToeplitzControls": [
+      "Encabulator.PortableToeplitzControls.controls",
+      "Encabulator.PortableToeplitzControls.singular_lower_bound"
+     ],
+     "PortableAffineControls": [
+      "Encabulator.PortableAffineControls.controls"
+     ],
+     "PortableSpectralControls": [
+      "Encabulator.PortableSpectralControls.controls"
+     ]
+    }
+   }
+  }
+ }
+}

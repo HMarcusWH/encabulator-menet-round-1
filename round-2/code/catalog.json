@@ -1,0 +1,908 @@
+{
+  "server": {
+    "name": "riemann-encabulator",
+    "title": "Riemann Encabulator 2",
+    "version": "0.2.1"
+  },
+  "python": "3.12.3",
+  "node_on_path": true,
+  "native_configured": true,
+  "stability_dependencies": true,
+  "backends": {
+    "base": true,
+    "native": true,
+    "reference": true,
+    "Node.js 22+": true,
+    "ENCABULATOR_VERIFIER": true,
+    "Linux with NumPy and SciPy": true,
+    "source": true,
+    "lean": true,
+    "research": true
+  },
+  "groups": {
+    "exact": [
+      {
+        "name": "exact_arithmetic",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "exact_interval",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "exact_matrix",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "exact_polynomial",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "signed_mobius_sums",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "threshold_determinant",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "discovery": [
+      {
+        "name": "check_recurrence",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "check_strategy",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "discover_recurrence",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "fit_recurrence",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "forecast_recurrence",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "solve_strategy",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "analytic": [
+      {
+        "name": "analytical_examples",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "eigenvalue_bracket",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "gaussian_weights",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "hidden_rank",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "prove_analysis",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "psd_budget",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "signed_comb",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "signed_sum",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "trace_rank",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "trace_rank_bound",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "verify_analysis",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "proofs": [
+      {
+        "name": "admit_proof",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "build_goal",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "plan_proof",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "show_goal",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "verify_native",
+        "requires": "ENCABULATOR_VERIFIER",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "verify_proof",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "research": [
+      {
+        "name": "graph_stack",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "prefix_continuations",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "replay_stability",
+        "requires": "Linux with NumPy and SciPy",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "rule90_intersection",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "rule90_spectrum",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "spectral_tail_rank",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "stability_certificate",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "stern_moments",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "composition": [
+      {
+        "name": "analysis_graph_batch",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "check_analysis_graph",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "check_quotient",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "compose_analysis",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "discover_quotient",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "positive_real_filter",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "replay_strategy",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "search_strategy",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "core_ops": [
+      {
+        "name": "core_atoms",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_characteristic",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_cookbook",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_dirichlet",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_eigenvalue",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_gram",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_hermite",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_hyperbola",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_inertia",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_integral",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_jensen",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_kernel_energy",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_laguerre",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_laplace",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_laurent",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_linear",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_moment_jet",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_moments",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_pick",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_polynomial",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_rank_check",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_residual",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_schur",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_shift",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_sparse_frequency",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_tree",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_weighted_gram",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_witness_check",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "profiles": [
+      {
+        "name": "arbitrary_arithmetic",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "arbitrary_ratio",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_arithmetic",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_gram",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_inertia",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_laplace",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_pick",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_poles",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "complex_solve",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "finite_mobius",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "finite_sphere",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "finite_threshold",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lattice_hermite",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lattice_homology",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lattice_module",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lattice_smith",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "multivariate_polynomial",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "multivariate_residue",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "multivariate_roots",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "multivariate_weight",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_dynamics",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_integral",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_interval",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_positive_definite",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_rectangle",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "validated_system",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "laws": [
+      {
+        "name": "historical_capability",
+        "requires": "research",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_analytic_batch",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_conjecture",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_filter",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_law_bank",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_observable",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_orbit",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_recurrence_study",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "native_transfer",
+        "requires": "native",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "formal": [
+      {
+        "name": "lean_export",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lean_receipts",
+        "requires": "source",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "lean_recurrence",
+        "requires": "lean",
+        "available": true,
+        "seconds": 180
+      },
+      {
+        "name": "lean_replay",
+        "requires": "lean",
+        "available": true,
+        "seconds": 180
+      }
+    ],
+    "studies": [
+      {
+        "name": "recheck_theorem",
+        "requires": "research",
+        "available": true,
+        "seconds": 45
+      },
+      {
+        "name": "replay_study",
+        "requires": "research",
+        "available": true,
+        "seconds": 420
+      },
+      {
+        "name": "screened_recurrence",
+        "requires": "research",
+        "available": true,
+        "seconds": 45
+      },
+      {
+        "name": "study_records",
+        "requires": "research",
+        "available": true,
+        "seconds": 45
+      }
+    ],
+    "contracts": [
+      {
+        "name": "core_contracts",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "core_replay",
+        "requires": "reference",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "engine_status",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ],
+    "domains": [
+      {
+        "name": "domain_call",
+        "requires": "Node.js 22+",
+        "available": true,
+        "seconds": 25
+      },
+      {
+        "name": "domain_catalog",
+        "requires": "base",
+        "available": true,
+        "seconds": 25
+      }
+    ]
+  },
+  "unavailable": {},
+  "available_tools": [
+    "admit_proof",
+    "analysis_graph_batch",
+    "analytical_examples",
+    "arbitrary_arithmetic",
+    "arbitrary_ratio",
+    "build_goal",
+    "check_analysis_graph",
+    "check_quotient",
+    "check_recurrence",
+    "check_strategy",
+    "complex_arithmetic",
+    "complex_gram",
+    "complex_inertia",
+    "complex_laplace",
+    "complex_pick",
+    "complex_poles",
+    "complex_solve",
+    "compose_analysis",
+    "core_atoms",
+    "core_characteristic",
+    "core_contracts",
+    "core_cookbook",
+    "core_dirichlet",
+    "core_eigenvalue",
+    "core_gram",
+    "core_hermite",
+    "core_hyperbola",
+    "core_inertia",
+    "core_integral",
+    "core_jensen",
+    "core_kernel_energy",
+    "core_laguerre",
+    "core_laplace",
+    "core_laurent",
+    "core_linear",
+    "core_moment_jet",
+    "core_moments",
+    "core_pick",
+    "core_polynomial",
+    "core_rank_check",
+    "core_replay",
+    "core_residual",
+    "core_schur",
+    "core_shift",
+    "core_sparse_frequency",
+    "core_tree",
+    "core_weighted_gram",
+    "core_witness_check",
+    "discover_quotient",
+    "discover_recurrence",
+    "domain_call",
+    "domain_catalog",
+    "eigenvalue_bracket",
+    "engine_status",
+    "exact_arithmetic",
+    "exact_interval",
+    "exact_matrix",
+    "exact_polynomial",
+    "finite_mobius",
+    "finite_sphere",
+    "finite_threshold",
+    "fit_recurrence",
+    "forecast_recurrence",
+    "gaussian_weights",
+    "graph_stack",
+    "hidden_rank",
+    "historical_capability",
+    "lattice_hermite",
+    "lattice_homology",
+    "lattice_module",
+    "lattice_smith",
+    "lean_export",
+    "lean_receipts",
+    "lean_recurrence",
+    "lean_replay",
+    "multivariate_polynomial",
+    "multivariate_residue",
+    "multivariate_roots",
+    "multivariate_weight",
+    "native_analytic_batch",
+    "native_conjecture",
+    "native_filter",
+    "native_law_bank",
+    "native_observable",
+    "native_orbit",
+    "native_recurrence_study",
+    "native_transfer",
+    "plan_proof",
+    "positive_real_filter",
+    "prefix_continuations",
+    "prove_analysis",
+    "psd_budget",
+    "recheck_theorem",
+    "replay_stability",
+    "replay_strategy",
+    "replay_study",
+    "rule90_intersection",
+    "rule90_spectrum",
+    "screened_recurrence",
+    "search_strategy",
+    "show_goal",
+    "signed_comb",
+    "signed_mobius_sums",
+    "signed_sum",
+    "solve_strategy",
+    "spectral_tail_rank",
+    "stability_certificate",
+    "stern_moments",
+    "study_records",
+    "threshold_determinant",
+    "trace_rank",
+    "trace_rank_bound",
+    "validated_dynamics",
+    "validated_integral",
+    "validated_interval",
+    "validated_positive_definite",
+    "validated_rectangle",
+    "validated_system",
+    "verify_analysis",
+    "verify_native",
+    "verify_proof"
+  ],
+  "ready": true,
+  "limits": {
+    "request_bytes": 262144,
+    "worker_result_bytes": 524288,
+    "worker_seconds": 25,
+    "parallel_workers": 2
+  },
+  "instructions": "Use reduced rational strings such as -3/5. Read encabulator://catalog and encabulator://examples/{name} for requirements and inputs. Retain the user's goal before planning a proof. A sample fit, stored result, conditional bound or open search is not an unconditional proof. Report domains, bounds and verification status."
+}
