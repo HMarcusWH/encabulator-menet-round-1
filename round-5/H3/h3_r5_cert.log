@@ -1,0 +1,5 @@
+G3-A {'Q': 0, '2': 0, '3': 0, '5': 0, '7': 0} agree with round 1: True calls so far 7
+G3-B {'Q': 4, '2': 6, '3': 4, '5': 4, '7': 4} agree with round 1: True calls so far 31
+G3-C {'Q': 42, '2': 126, '3': 42, '5': 42, '7': 42} agree with round 1: True calls so far 127
+G3-D {'Q': 21, '2': 30, '3': 22, '5': 21, '7': 21} agree with round 1: True calls so far 389
+G3-E {'Q': 2, '2': 3, '3': 5, '5': 2, '7': 2} agree with round 1: True calls so far 540

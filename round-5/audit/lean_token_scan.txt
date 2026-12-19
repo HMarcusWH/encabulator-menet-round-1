@@ -1,0 +1,16 @@
+# Lean forbidden-token scan (protocol section 1.4), 2026-12-19T15:22:40Z
+# Tokens: sorry admit native_decide unsafe partial implemented_by axiom opaque extern ofReduceBool skipKernelTC trustCompiler set_option macro elab
+# Files (every .lean file in the repository after round 5 is added):
+  round-2/H1/lean/GraphLie/AnyCharacteristic.lean
+  round-2/H1/lean/GraphLie/CharTwoQuasiCentroid.lean
+  round-2/H1/lean/GraphLie/VerifyAnyChar.lean
+  round-2/H1/lean/GraphLie/VerifyCharTwo.lean
+  round-4/lean/Round4.lean
+  round-4/lean/Round4/H2Preorder.lean
+  round-4/lean/Round4/H4Combinatorics.lean
+  round-4/lean/Verify.lean
+  round-5/lean/Round5.lean
+  round-5/lean/Round5/H2SNF.lean
+  round-5/lean/Verify.lean
+# Hits (word match, comments included):
+  none

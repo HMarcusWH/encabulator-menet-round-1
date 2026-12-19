@@ -1,0 +1,176 @@
+{
+ "h3_holdout": {
+  "G3-A": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "answer": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "agree": true
+  },
+  "G3-B": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    6,
+    4,
+    4,
+    4,
+    4
+   ],
+   "answer": [
+    6,
+    4,
+    4,
+    4,
+    4
+   ],
+   "agree": true
+  },
+  "G3-C": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    126,
+    42,
+    42,
+    42,
+    42
+   ],
+   "answer": [
+    126,
+    42,
+    42,
+    42,
+    42
+   ],
+   "agree": true
+  },
+  "G3-D": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    30,
+    22,
+    21,
+    21,
+    21
+   ],
+   "answer": [
+    30,
+    22,
+    21,
+    21,
+    21
+   ],
+   "agree": true
+  },
+  "G3-E": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    3,
+    5,
+    2,
+    2,
+    2
+   ],
+   "answer": [
+    3,
+    5,
+    2,
+    2,
+    2
+   ],
+   "agree": true
+  }
+ },
+ "h3_small": {
+  "graphs_n_le_5": 52,
+  "mismatches_vs_block_theorem": 0
+ },
+ "h2_holdout": {
+  "H2-1": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "formula": 16,
+   "agree": true
+  },
+  "H2-2": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    13,
+    13,
+    13,
+    13,
+    13
+   ],
+   "formula": 13,
+   "agree": true
+  },
+  "H2-3": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    13,
+    13,
+    13,
+    13,
+    13
+   ],
+   "formula": 13,
+   "agree": true
+  },
+  "H2-4": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    13,
+    13,
+    13,
+    13,
+    13
+   ],
+   "formula": 13,
+   "agree": true
+  },
+  "H2-5": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "formula": 18,
+   "agree": true
+  },
+  "H2-6": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "formula": 11,
+   "agree": true
+  },
+  "H2-7": {
+   "literal_F2_F3_F5_F7_Qproxy": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "formula": 12,
+   "agree": true
+  }
+ },
+ "h2_small": {
+  "hypergraphs_n_le_6": 196,
+  "mismatches_vs_formula": 0
+ }
+}

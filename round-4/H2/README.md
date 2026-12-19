@@ -1,5 +1,8 @@
 [↑ Round 4](../README.md) · [Master README](../../README.md)
 
+> **Later:** the last step of the proof below ("every coefficient used is ±1, so the Smith entries are all 1") does
+> not follow as written. The conclusion is true, and [round 5](../../round-5/H2/README.md) gives the correct argument.
+
 # H2, round 4: the Der₀ formula, written out in full; the preorder in Lean
 
 Rounds 1–2 settled H2:

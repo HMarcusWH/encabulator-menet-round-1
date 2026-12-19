@@ -1,6 +1,6 @@
 [↑ Round 1](../README.md) · [Master README](../../README.md)
 
-> **Later:** the Der₀ formula is proved in full in [round 4](../../round-4/H2/README.md), and ≽ is proved to be a preorder in Lean.
+> **Later:** the Der₀ formula is proved in full in [round 4](../../round-4/H2/README.md), and ≽ is proved to be a preorder in Lean. The Smith forms of all four flattenings are proved in Lean for every hypergraph in [round 5](../../round-5/H2/README.md).
 
 # H2: 3-uniform hypergraph 3-Lie algebras
 

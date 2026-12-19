@@ -1,5 +1,7 @@
 [↑ Round 3](../README.md) · [Master README](../../README.md)
 
+> **Later:** Theorem S is re-derived in [round 5](../../round-5/H3/README.md) as a corollary of the Block Theorem.
+
 # H3, round 3: why G3-C jumps at p = 2 (a proof for all stars)
 
 Rounds 1 and 2 certified the H3 numbers. Round 3 explains the largest modular jump: G3-C = K₁,₆ has dimension 42

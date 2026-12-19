@@ -19,7 +19,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-ROUNDS = ["round-1", "round-2", "round-3", "round-4"]
+ROUNDS = ["round-1", "round-2", "round-3", "round-4", "round-5"]
 SKIP_DIRS = {".git", ".lake", "_build", "__pycache__", "third_party"}
 
 

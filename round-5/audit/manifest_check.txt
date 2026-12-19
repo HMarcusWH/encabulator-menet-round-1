@@ -1,0 +1,8 @@
+# Protocol step 1: verify uploaded MANIFEST.sha256 digests (run 2026-12-19T15:11:34Z)
+TRACK2_SEALED_BENCHMARK.md expected=b80a89fe5ffef7dc7e3c14b35143fa8a03de023a9bd5cbc25cddb2f7d2be1261 actual=b80a89fe5ffef7dc7e3c14b35143fa8a03de023a9bd5cbc25cddb2f7d2be1261 MATCH
+PROTOCOL.md expected=9be3cb6a82d8a058d0ecaddfa605cd209e3d724c2cf45aa6eb70ed1173fa143d actual=9be3cb6a82d8a058d0ecaddfa605cd209e3d724c2cf45aa6eb70ed1173fa143d MATCH
+SEALED_ANSWER_KEY.md: commitment only, 1ea83266762ff09c6df82f125ec7eff18cd6c643be3da28dd3275eb694bc995c; file not received (released after submission)
+Other uploads (not covered by the manifest; digests recorded for the record):
+95078d15928e28471264da85143430d0ae508371aad5124fca042e4ec61c51df  MESHUGAH_AUDIT_REPORT.md
+e40357f1aaf3e8bb0ce097c7766d272d25138fec48f9ecfa585c3f439859720f  track1_certificate.yaml
+a98879d7787485942ebf2fe2e2880627f54c1171413d55f6a00ad0d5bf0bcb9a  claim_ledger.md

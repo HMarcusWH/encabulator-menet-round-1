@@ -1,5 +1,8 @@
 [↑ Round 4](../README.md) · [Master README](../../README.md)
 
+> **Later:** [round 5](../../round-5/H3/README.md) proves the Block Theorem. It explains every graph, including G3-B,
+> G3-D and G3-E, and proves the path and complete-graph formulas observed here.
+
 # H3, round 4: the structure behind the weight −2 cohomology
 
 Round 3 proved Theorem S (stars) and listed the other families as observations. Round 4 adds three things:

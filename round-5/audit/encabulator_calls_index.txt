@@ -1,0 +1,30 @@
+# Encabulator MCP call logs (protocol section 1.4: log 1 of 3)
+# Every file is JSON Lines; each line is one JSON-RPC request with its response, as sent to riemann-encabulator 0.2.1
+# (commit 2892cf71cf63761d4708c6916f24db4555e79e42). Line count includes the initialize handshake of each server session.
+# Call totals by round (tools/call only): 1: 15,812; 2: 2,209; 3: 6,132; 4: 12,778 (+608 failed attempt, kept); 5: 1,235. All: 38,166.
+# lines  sha256 (first 16 hex)  file
+820  ccaf2dd1fb0c2570  round-1/H1/calls_h1.jsonl
+173  d1b4873767eaa042  round-1/H2/calls_h2.jsonl
+7227  ce70e3a765d16ec3  round-1/H3/calls_h3_run1_G3A-D.jsonl
+6261  f65e4fbc46e866d4  round-1/H3/calls_h3_run2_aborted_loop_bug.jsonl
+477  e85f5d90e13f10cb  round-1/H3/calls_h3_run3_G3E_and_exact_mod2.jsonl
+798  56a19ab96a090f45  round-1/H4/calls_h4.jsonl
+47  c0b6f8391235894d  round-1/Track1/calls_track1.jsonl
+9  856467eee8e01927  round-1/code/calls_probes.jsonl
+229  cc89a3fbe0ef8918  round-2/H2/calls_h2_r2.jsonl
+1388  41e0eca7001f7b37  round-2/H3/calls_h3_r2.jsonl
+548  c19a1f1a9f83e067  round-2/H4/calls_h4_r2.jsonl
+8  a2f820ff816b308d  round-2/Track1/calls_track1_r2.jsonl
+36  73fb14719fd0b40a  round-2/code/calls_study.jsonl
+954  c86ea0771ea14374  round-3/H3/calls_h3_r3.jsonl
+5178  99e36bc8e3bdef94  round-3/H4/calls_h4_r3.jsonl
+2229  c558d021d3d038ff  round-4/H3/calls_h3_r4.jsonl
+10549  1a428095c8ac0cb9  round-4/H4/calls_h4_r4.jsonl
+99  2b290fa661776cf8  round-4/H4/failed_first_profile_attempt/calls_profile_p3_3K2.jsonl
+136  d53b90713506a429  round-4/H4/failed_first_profile_attempt/calls_profile_p3_G4-A(C7).jsonl
+136  cef600828cee4336  round-4/H4/failed_first_profile_attempt/calls_profile_p3_G4-C(P7).jsonl
+136  8732525cc8373c61  round-4/H4/failed_first_profile_attempt/calls_profile_p3_G4-D.jsonl
+101  16290808ea793450  round-4/H4/failed_first_profile_attempt/calls_profile_p3_K3+K3.jsonl
+1385  7fc94becce9b9207  round-4/H4/round3_aborted_serial_run_calls.jsonl
+541  510f00476b40bba5  round-5/H3/calls_h3_r5.jsonl
+696  2c1065a66883e3ab  round-5/audit/calls_boundary.jsonl

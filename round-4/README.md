@@ -1,4 +1,7 @@
-[Master README](../README.md) · [← Round 3](../round-3/README.md)
+[Master README](../README.md) · [← Round 3](../round-3/README.md) · [Round 5 →](../round-5/README.md)
+
+> **Update (added in round 5).** The H3 path and complete-graph formulas listed below as "not proved" are now
+> corollaries of the round-5 Block Theorem, and the H2 Smith forms are proved in Lean. See [round 5](../round-5/README.md).
 
 # Round 4: closing the gaps
 

@@ -1,0 +1,23 @@
+H3 K1 [0, 0, 0, 0, 0] agree True calls 0
+H3 K2 [3, 3, 3, 3, 3] agree True calls 2
+H3 K2+K1 [5, 5, 5, 5, 5] agree True calls 6
+H3 K2+2K1 [7, 7, 7, 7, 7] agree True calls 16
+H3 P3=K1,2 [6, 6, 6, 6, 6] agree True calls 27
+H3 P4 [5, 6, 5, 5, 5] agree True calls 60
+H3 2K2 [6, 6, 6, 6, 6] agree True calls 84
+H3 K3 [6, 6, 9, 6, 6] agree True calls 108
+H3 K4 [10, 10, 20, 10, 10] agree True calls 352
+H3 C4 [4, 4, 4, 4, 4] agree True calls 394
+H3 K1,3 [12, 18, 12, 12, 12] agree True calls 424
+H3 P5 [4, 6, 4, 4, 4] agree True calls 495
+H3 C5 [0, 0, 0, 0, 0] agree True calls 577
+H3 K3+K1 [14, 14, 17, 14, 14] agree True calls 609
+H2 n0 [0, 0, 0, 0, 0] formula 0 agree True
+H2 n1 [1, 1, 1, 1, 1] formula 1 agree True
+H2 n3,m0 [9, 9, 9, 9, 9] formula 9 agree True
+H2 single edge [9, 9, 9, 9, 9] formula 9 agree True
+H2 single edge + isolated [13, 13, 13, 13, 13] formula 13 agree True
+H2 two edges share a pair [12, 12, 12, 12, 12] formula 12 agree True
+H2 K5(3) complete [25, 25, 25, 25, 25] formula 25 agree True
+H2 H2-4 + isolated [19, 19, 19, 19, 19] formula 19 agree True
+calls 695
