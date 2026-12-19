@@ -10,33 +10,37 @@ The problems come from two papers:
 - arXiv:2612.26226, on Dani–Mainkar graph Lie algebras (H1, H3, H4) and their 3-Lie analogues (H2);
 - arXiv:2611.26896, on cyclic and dihedral Ramsey numbers.
 
-All four rounds use riemann-encabulator 0.2.1, commit `2892cf71cf63761d4708c6916f24db4555e79e42`. Each round
-lives in its own folder and is kept as it was written. Later corrections are added as banners at the top of the
-affected pages. This page tells the story across the rounds.
+All four rounds use riemann-encabulator 0.2.1, commit `2892cf71cf63761d4708c6916f24db4555e79e42`. Earlier kit
+(round 0, public): [encabulator-menet-benchmark](https://github.com/HMarcusWH/encabulator-menet-benchmark).
 
-Earlier kit (round 0, public): [encabulator-menet-benchmark](https://github.com/HMarcusWH/encabulator-menet-benchmark).
+## In one minute
 
-## Where things stand
+- **H1 is settled in Lean.** In characteristic 2 the quasi-centroid is Comm ⊕ leaf shifts, for every finite simple
+  graph. The proof is a universal Lean 4 proof on Menet's own library.
+- **H4 is solved in general, not just for the four instances.** n_G(ℤ) is flattening-SNF rigid **if and only if G is
+  a threshold graph**. So G4-B is rigid, and G4-A, G4-C and G4-D are not. Along the way, our own round-2 conjecture
+  was refuted by 2K₂.
+- **H2 is proved.** All flattening SNFs are 1, and dim Der₀ = n + #{(i,j) : i ≠ j, i ≽ j} over every field.
+- **H3 is computed exactly and partly explained.** All 25 dimensions are certified. The F₂ jump for the star G3-C
+  (42 → 126) and the zero for the cycle G3-A are now theorems.
+- **Track 1 replays.** All 10 headline claims of the audit reproduce. We also report defects in the audit's own
+  mutation certificate.
+- **One idea runs through all of it:** the vicinal preorder w ≼ u ⇔ N(w)∖{u} ⊆ N(u).
 
-| Problem | Question (short) | Final answer | Strongest evidence | Where |
-|---|---|---|---|---|
-| Track 1 | Do the audit's claims replay? | 10/10 headline claims replay. CNV-1 is closed. One presentation slip (P2-1) is conceded. The audit's own mutation certificate has defects | Encabulator replays, plus kernel-checked `lean_replay` | [round-1/Track1](round-1/Track1), [round-2/Track1](round-2/Track1) |
-| **H1** | Char-2 quasi-centroid = Comm ⊕ leaf shifts? | **Yes, for every finite simple graph** | **Lean 4 (L4)** on Menet's GraphLie library, 0 `sorry` | [round-2/H1](round-2/H1) |
-| **H2** | Flattening SNFs and Der₀ for 3-uniform hypergraph 3-Lie algebras | SNFs all 1. **dim Der₀ = n + #{(i,j): i ≠ j, i ≽ j}** over every field. No torsion | Full prose proof; preorder in **Lean**; Encabulator on all 7 instances; formula checked on 2,839 hypergraphs | [round-1/H2](round-1/H2), [round-4/H2](round-4/H2) |
-| **H3** | dim H²₋₂ over ℚ, F₂, F₃, F₅, F₇ for five 7-vertex graphs | See the table below. Jumps occur only at p = 2, 3. **Theorems S and Z explain G3-C and G3-A** | Encabulator certificates for every block; prose proofs of the Support Lemma and Theorems S and Z | [round-1/H3](round-1/H3), [round-3/H3](round-3/H3), [round-4/H3](round-4/H3) |
-| **H4** | Which n_G(ℤ) are flattening-SNF rigid? | G4-B rigid; G4-A, G4-C, G4-D not. **In general: rigid ⇔ G is threshold (Theorem C)** | Self-contained prose proof; combinatorial core in **Lean**; Encabulator certificates; all 1,043 graphs with n ≤ 7 checked | [round-2/H4](round-2/H4), [round-3/H4](round-3/H4), [round-4/H4](round-4/H4) |
+## How to read this repository
 
-**H3 dimensions** (bold = jump):
+| If you have | Read |
+|---|---|
+| 5 minutes | this page, down to "How the mathematics evolved" |
+| 30 minutes | [round-4/H4](round-4/H4/README.md), the full self-contained proof of Theorem C; then [round-4/H3](round-4/H3/README.md) and [round-4/H2](round-4/H2/README.md) |
+| an afternoon | the rounds in order: [1](round-1/README.md) → [2](round-2/README.md) → [3](round-3/README.md) → [4](round-4/README.md). Each page links to the next |
+| a wish to check | `python3 verify_repo.py` (offline integrity), then [Re-running](#re-running) |
 
-| Graph | ℚ | F₂ | F₃ | F₅ | F₇ | Explained by |
-|---|---|---|---|---|---|---|
-| G3-A (C₇) | 0 | 0 | 0 | 0 | 0 | Theorem Z (round 4) |
-| G3-B (P₇) | 4 | **6** | 4 | 4 | 4 | path family, verified to n = 12 (not proved) |
-| G3-C (K₁,₆) | 42 | **126** | 42 | 42 | 42 | Theorem S (round 3) |
-| G3-D | 21 | **30** | **22** | 21 | 21 | certified only |
-| G3-E | 2 | **3** | **5** | 2 | 2 | certified only |
+Each round is kept as it was written. Statements that a later round superseded carry a banner on their page.
 
-**Proof levels** follow Menet's protocol:
+## Theorem index
+
+Proof levels follow Menet's protocol:
 
 | Level | Meaning |
 |---|---|
@@ -44,6 +48,41 @@ Earlier kit (round 0, public): [encabulator-menet-benchmark](https://github.com/
 | L3 | audited prose proof |
 | L2 | certified exact instances |
 | L1 | uncertified computation or search |
+
+"L3 candidate" means a complete prose proof that has not yet been through the protocol's audit.
+
+| Result | Statement | Evidence | Home |
+|---|---|---|---|
+| **H1** | char K = 2: φ is a quasi-centroid of n_G ⇔ φ = ψ + (leaf shifts) with ψ commuting; the split is unique | **L4** (Lean 4, 0 `sorry`, standard axioms) | [round-2/H1](round-2/H1/README.md) |
+| **H2 SNFs** | every flattening of the 3-Lie structure tensor has Smith form 1^m | L3 candidate + L2 for all 7 | [round-1/H2](round-1/H2/README.md) |
+| **H2 Der₀** | dim Der₀ = n + #{(i,j) : i ≠ j, i ≽ j} over every field, where i ≽ j ⇔ every edge e ∋ j with i ∉ e has (e∖{j})∪{i} ∈ E. No torsion over ℤ | L3 candidate; ≽ is a preorder in **L4**; L2 for all 7; L1 on 2,839 hypergraphs | [round-4/H2](round-4/H2/README.md) |
+| **Theorem A** | G has no isolated vertices and is threshold ⇒ every flattening-trivial graded ℤ-form of n_G is standard | L3 candidate + L2 shears | [round-2/H4](round-2/H4/README.md) |
+| **2K₂** | counterexample to Conjecture B: threshold components, yet not rigid | L2 | [round-3/H4](round-3/H4/README.md) |
+| **Theorem C** | G without isolated vertices: n_G(ℤ) is flattening-SNF rigid ⇔ G is threshold | L3 candidate, self-contained; Lemma R and the case split in **L4**; L2 for 10 representatives; L1 for all 980 non-threshold graphs with n ≤ 7 | [round-4/H4](round-4/H4/README.md) |
+| **Lemma R** | u ∈ S and ρ(S) ≤ deg u ⇒ S ⊆ ↓u; and ρ(↓u) = deg u, where ρ(S) = \|N[S]\| − c(G[S]) | **L4**; L2 for 10 graphs; L1 for 1,043 graphs | [round-4/H4](round-4/H4/README.md) |
+| **Theorem S** | star K₁,ₖ: dim H²₋₂ = k(k+1) if char ≠ 2, and k²(k+1)/2 if char = 2 | L3 candidate + L2 for k = 3 … 8 | [round-3/H3](round-3/H3/README.md) |
+| **Support Lemma** | in a weight −2 cocycle, the v_c-coefficient of φ(v_b, e) vanishes unless c ≼ b, and φ on E×E is determined by φ on V×E | L3 candidate; L1: reduced system = full system on all 155 graphs with n ≤ 6 | [round-4/H3](round-4/H3/README.md) |
+| **Theorem Z** | G connected, n ≥ 3, trivial vicinal preorder ⇒ H²₋₂ = 0 over every field (covers every C_n with n ≥ 5) | L3 candidate + L2 for C₅–C₉ | [round-4/H3](round-4/H3/README.md) |
+
+## Final answers to the holdout
+
+| Problem | Answer | Home |
+|---|---|---|
+| Track 1 | 10/10 headline claims replay; CNV-1 closed; P2-1 conceded; four defects in the audit's mutation certificate | [round-1/Track1](round-1/Track1/README.md), [round-2/Track1](round-2/Track1/README.md) |
+| H1 | yes, for every finite simple graph (L4) | [round-2/H1](round-2/H1/README.md) |
+| H2 | all SNFs 1; dim Der₀ for all 7 instances, the same in every characteristic, given by the formula above | [round-1/H2](round-1/H2/README.md), [round-4/H2](round-4/H2/README.md) |
+| H3 | the table below | [round-1/H3](round-1/H3/README.md) |
+| H4 | G4-B rigid; G4-A, G4-C, G4-D not rigid | [round-2/H4](round-2/H4/README.md), [round-4/H4](round-4/H4/README.md) |
+
+**H3: dim H²(n_G, n_G)₋₂** (bold = jump relative to ℚ):
+
+| Graph | ℚ | F₂ | F₃ | F₅ | F₇ | Explained by |
+|---|---|---|---|---|---|---|
+| G3-A (C₇) | 0 | 0 | 0 | 0 | 0 | Theorem Z (round 4) |
+| G3-B (P₇) | 4 | **6** | 4 | 4 | 4 | path pattern, verified up to P₁₂, not proved |
+| G3-C (K₁,₆) | 42 | **126** | 42 | 42 | 42 | Theorem S (round 3) |
+| G3-D | 21 | **30** | **22** | 21 | 21 | certified only |
+| G3-E | 2 | **3** | **5** | 2 | 2 | certified only |
 
 ## How the mathematics evolved
 
@@ -178,6 +217,17 @@ The vicinal preorder w ≼ u ⇔ N(w)∖{u} ⊆ N(u) appears in every problem:
   Both are verified, not proved. G3-D and G3-E are certified but not explained by a theorem. The holdout answers do
   not depend on any of this.
 
+## Integrity checks
+
+The final end-to-end pass (2026-12-19) ran from a fresh clone:
+
+| Check | Result |
+|---|---|
+| `python3 verify_repo.py`: links, JSON and JSONL validity, script syntax, all four manifests | OK |
+| Round-4 Lean, rebuilt from clean against the pinned Mathlib; `Verify.lean` axiom report | builds; 0 `sorry`; only `propext`, `Classical.choice`, `Quot.sound` |
+| Own-code checks rerun: H2 formula (2,839), H4 Lemma R and case-split screen (1,043 graphs), H3 reduced = full (155), H3 families | identical to the committed JSON and text |
+| Live Encabulator replay of the Lemma R certificates for 2K₂ and P₄ | identical to the committed results |
+
 ## Layout
 
 | Folder | Contents |
@@ -214,6 +264,9 @@ ENCABULATOR_PYTHON=/path/to/encabulator/venv/bin/python ENC_TRANSCRIPT=my_calls.
 ```
 
 Each script's docstring gives its arguments.
+
+**Offline check.** `python3 verify_repo.py` needs only the standard library. It checks every link, every JSON and
+JSONL file, script syntax, and each round's `MANIFEST.sha256`.
 
 **Lean.**
 

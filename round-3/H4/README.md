@@ -1,3 +1,5 @@
+[↑ Round 3](../README.md) · [Master README](../../README.md)
+
 > **Update (added in round 4).** Two parts of this page are superseded. Theorem C itself is unchanged.
 >
 > - **Lemma 3** cited Deré–Mainkar. Round 4 replaces the citation with a self-contained argument: Lemma R shows the

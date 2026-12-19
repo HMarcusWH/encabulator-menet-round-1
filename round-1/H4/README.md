@@ -1,3 +1,7 @@
+[↑ Round 1](../README.md) · [Master README](../../README.md)
+
+> **Later:** G4-B was proved rigid in [round 2](../../round-2/H4/README.md). The general answer, rigid ⇔ G threshold, is Theorem C ([round 3](../../round-3/H4/README.md), made self-contained in [round 4](../../round-4/H4/README.md)).
+
 # H4: flattening-SNF rigidity
 
 Scripts:

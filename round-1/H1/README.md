@@ -1,3 +1,7 @@
+[↑ Round 1](../README.md) · [Master README](../../README.md)
+
+> **Later:** a universal Lean 4 proof (L4) was given in [round 2](../../round-2/H1/README.md).
+
 # H1: char-2 quasi-centroid theorem
 
 **Claim.** Let char k = 2 and let G be any finite simple graph. Then

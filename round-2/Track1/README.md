@@ -1,3 +1,5 @@
+[↑ Round 2](../README.md) · [Master README](../../README.md)
+
 # Track 1, round 2
 
 `lean_replay` compiled the Encabulator's own Lean proof groups in a fresh Lean 4.35.0 process, with

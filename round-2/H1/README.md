@@ -1,3 +1,5 @@
+[↑ Round 2](../README.md) · [Master README](../../README.md)
+
 # H1, round 2: universal Lean 4 proof (L4)
 
 File: `lean/GraphLie/CharTwoQuasiCentroid.lean`, 331 lines. It sits on top of:

@@ -1,3 +1,7 @@
+[↑ Round 1](../README.md) · [Master README](../../README.md)
+
+> **Later:** the Der₀ formula is proved in full in [round 4](../../round-4/H2/README.md), and ≽ is proved to be a preorder in Lean.
+
 # H2: 3-uniform hypergraph 3-Lie algebras
 
 Scripts: `run_h2.py` (Der₀ systems) and `run_h2b.py` (flattening SNFs and the closed-form check).

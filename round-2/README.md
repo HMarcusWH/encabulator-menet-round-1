@@ -1,3 +1,5 @@
+[Master README](../README.md) · [← Round 1](../round-1/README.md) · [Round 3 →](../round-3/README.md)
+
 > **Erratum (added in round 4).** The H4 conjecture in the table below ("rigid ⇔ every component is threshold") is
 > false. Round 3 refuted it and proved the correct criterion, rigid ⇔ G threshold. See the
 > [master README](../README.md).

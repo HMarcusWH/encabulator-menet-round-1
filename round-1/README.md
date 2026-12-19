@@ -1,6 +1,6 @@
-# Round 1: the siege
+[Master README](../README.md) · [Round 2 →](../round-2/README.md)
 
-[← master README](../README.md)
+# Round 1: the siege
 
 > **Later rounds.** H1 reached L4 (Lean) in [round 2](../round-2/H1). G4-B was proved rigid in
 > [round 2](../round-2/H4), and the general answer (rigid ⇔ threshold) is in [round 3](../round-3/H4) and

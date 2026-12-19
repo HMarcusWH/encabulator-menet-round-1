@@ -9,7 +9,7 @@ anc/lean/GraphLie/Verify.lean: OK
 anc/lean/lakefile.toml: OK
 anc/lean/lean-toolchain: OK
 anc/scripts/verify_dimensions.py: OK
-verified: /home/user/encabulator-menet-round-1/round-2/H1/lean/third_party/menet-2612.26226v1/anc
+verified: <repo>/round-2/H1/lean/third_party/menet-2612.26226v1/anc
 ✔ [2/18] Built GraphLie.Basic (673ms)
 ✔ [4/18] Built GraphLie.LieAlgebra (497ms)
 ✔ [6/18] Built GraphLie.Derivations (1.5s)

@@ -1,3 +1,5 @@
+[Master README](../README.md) · [← Round 2](../round-2/README.md) · [Round 4 →](../round-4/README.md)
+
 > **Update (added in round 4).** Round 4 closes the gaps listed below:
 >
 > - Theorem C no longer depends on a published theorem;

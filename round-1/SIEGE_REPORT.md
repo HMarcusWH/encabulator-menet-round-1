@@ -233,7 +233,7 @@ consistent with rigidity. But **no proof is offered**, and larger-index lattices
 ## Honest limits
 
 - **No L4 for H1.** The Encabulator exports Lean only for instance certificates, not universal theorems. A universal Lean
-  proof of H1 could be built on our existing `AnyCharacteristic.lean` QCent lemmas, but that work goes beyond the Encabulator.
+  proof of H1 could be built on our existing `AnyCharacteristic.lean` QCent lemmas (from the round-0 kit; round 2 did exactly this, see `../round-2/H1/lean`), but that work goes beyond the Encabulator.
 - **Some steps are my search code, not Encabulator math.** These are flagged as search: H3 mod-2 kernel witnesses, H4
   candidate screening, and the H2 transitivity brute force. The resulting certificates were all checked by the Encabulator.
 - **G4-B is unresolved.**

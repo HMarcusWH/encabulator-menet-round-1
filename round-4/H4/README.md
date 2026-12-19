@@ -1,3 +1,5 @@
+[↑ Round 4](../README.md) · [Master README](../../README.md)
+
 # H4, round 4: a self-contained proof of Theorem C
 
 **Theorem C.** Let G be a finite simple graph without isolated vertices. Then
@@ -148,7 +150,7 @@ any lattice. That proof cites nothing. ∎
 |---|---|---|---|---|
 | Lemma 0 (rank formula) | ✓ | – | rank calls inside the Lemma R certificate | 727,782 checks (ℚ, F₂, F₃) |
 | Lemma R | ✓ | ✓ `lemmaR_sub`, `lemmaR_eq` | 10 graphs (`lemmaR_*.json`) | 1,043 graphs |
-| Lemma 3\* | ✓ | – | splitting indices for 10 graphs at p = 2, 3 (round 3, `h4_r3.json`) | 980 graphs at p = 2, 3, 5 (round 3) |
+| Lemma 3\* | ✓ | – | splitting indices for 10 graphs at p = 2, 3 (round 3, [`h4_r3.json`](../../round-3/H4/h4_r3.json)) | 980 graphs at p = 2, 3, 5 (round 3) |
 | Lemmas 1, 2 (F1-triviality) | ✓ (round 3) | – | 10 graphs at p = 2, 3 (round 3) | 980 graphs at p = 2, 3, 5 (round 3) |
 | Lemma 4\* | ✓ | ✓ `exists_close_incomparable` | – | 932 connected non-threshold graphs |
 | Theorem A (⇐) | ✓ (round 2) | – | G4-B shears (round 2) | 155 graphs (round 2) |

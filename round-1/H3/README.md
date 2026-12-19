@@ -1,3 +1,7 @@
+[↑ Round 1](../README.md) · [Master README](../../README.md)
+
+> **Later:** G3-C is explained by Theorem S ([round 3](../../round-3/H3/README.md)), and G3-A by Theorem Z ([round 4](../../round-4/H3/README.md)).
+
 # H3: weight −2 cohomology for the 7-vertex graphs
 
 Scripts: `run_h3.py` (G3-A to D) and `run_h3b.py` (G3-E and exact mod-p resolution).
