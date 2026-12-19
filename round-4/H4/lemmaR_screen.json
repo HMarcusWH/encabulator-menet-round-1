@@ -1,0 +1,9 @@
+{
+ "graphs": 1043,
+ "rank_formula_checks": 727782,
+ "rank_formula_fail": 0,
+ "monotone_fail": 0,
+ "lemmaR_fail": 0,
+ "lemma4_checked": 932,
+ "lemma4_fail": 0
+}

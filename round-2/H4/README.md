@@ -1,3 +1,8 @@
+> **Erratum (added in round 4).** Conjecture B below is **false**: 2K₂ is a counterexample (round 3). The correct
+> statement, Theorem C (rigid ⇔ G is threshold), is proved in [`round-3/H4`](../../round-3/H4/README.md). Round 4
+> makes that proof self-contained: see [`round-4/H4`](../../round-4/H4/README.md). Everything else on this page
+> stands.
+
 # H4, round 2: complete classification
 
 | Graph | Verdict | Evidence |

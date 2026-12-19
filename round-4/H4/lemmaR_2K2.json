@@ -1,0 +1,425 @@
+{
+ "2K2": {
+  "n": 4,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "down_sets": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    2,
+    3
+   ],
+   "3": [
+    2,
+    3
+   ]
+  },
+  "vertices": {
+   "0": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "2": 2,
+     "3": 2
+    },
+    "lemma_R_holds": true
+   },
+   "1": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "2": 2,
+     "3": 2
+    },
+    "lemma_R_holds": true
+   },
+   "2": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "0": 2,
+     "1": 2
+    },
+    "lemma_R_holds": true
+   },
+   "3": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "0": 2,
+     "1": 2
+    },
+    "lemma_R_holds": true
+   }
+  },
+  "lemma_R_holds_all": true,
+  "calls": 68
+ },
+ "_calls": 416,
+ "P4": {
+  "n": 4,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "down_sets": {
+   "0": [
+    0
+   ],
+   "1": [
+    0,
+    1,
+    3
+   ],
+   "2": [
+    0,
+    2,
+    3
+   ],
+   "3": [
+    3
+   ]
+  },
+  "vertices": {
+   "0": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "1": 2,
+     "2": 2,
+     "3": 2
+    },
+    "lemma_R_holds": true
+   },
+   "1": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "2": 3
+    },
+    "lemma_R_holds": true
+   },
+   "2": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "1": 3
+    },
+    "lemma_R_holds": true
+   },
+   "3": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "0": 2,
+     "1": 2,
+     "2": 2
+    },
+    "lemma_R_holds": true
+   }
+  },
+  "lemma_R_holds_all": true,
+  "calls": 68
+ },
+ "C4": {
+  "n": 4,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "down_sets": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    1,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    1,
+    3
+   ]
+  },
+  "vertices": {
+   "0": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "1": 3,
+     "3": 3
+    },
+    "lemma_R_holds": true
+   },
+   "1": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 3,
+     "2": 3
+    },
+    "lemma_R_holds": true
+   },
+   "2": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "1": 3,
+     "3": 3
+    },
+    "lemma_R_holds": true
+   },
+   "3": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 3,
+     "2": 3
+    },
+    "lemma_R_holds": true
+   }
+  },
+  "lemma_R_holds_all": true,
+  "calls": 68
+ },
+ "bowtie": {
+  "n": 5,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "down_sets": {
+   "0": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "1": [
+    1,
+    2
+   ],
+   "2": [
+    1,
+    2
+   ],
+   "3": [
+    3,
+    4
+   ],
+   "4": [
+    3,
+    4
+   ]
+  },
+  "vertices": {
+   "0": {
+    "deg_from_rank": 4,
+    "rank_down_u": 4,
+    "rank_u_w_for_w_outside": {},
+    "lemma_R_holds": true
+   },
+   "1": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 4,
+     "3": 3,
+     "4": 3
+    },
+    "lemma_R_holds": true
+   },
+   "2": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 4,
+     "3": 3,
+     "4": 3
+    },
+    "lemma_R_holds": true
+   },
+   "3": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 4,
+     "1": 3,
+     "2": 3
+    },
+    "lemma_R_holds": true
+   },
+   "4": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "0": 4,
+     "1": 3,
+     "2": 3
+    },
+    "lemma_R_holds": true
+   }
+  },
+  "lemma_R_holds_all": true,
+  "calls": 104
+ },
+ "P3+K2": {
+  "n": 5,
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "down_sets": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ],
+   "3": [
+    3,
+    4
+   ],
+   "4": [
+    3,
+    4
+   ]
+  },
+  "vertices": {
+   "0": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "1": 2,
+     "3": 2,
+     "4": 2
+    },
+    "lemma_R_holds": true
+   },
+   "1": {
+    "deg_from_rank": 2,
+    "rank_down_u": 2,
+    "rank_u_w_for_w_outside": {
+     "3": 3,
+     "4": 3
+    },
+    "lemma_R_holds": true
+   },
+   "2": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "1": 2,
+     "3": 2,
+     "4": 2
+    },
+    "lemma_R_holds": true
+   },
+   "3": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "0": 2,
+     "1": 3,
+     "2": 2
+    },
+    "lemma_R_holds": true
+   },
+   "4": {
+    "deg_from_rank": 1,
+    "rank_down_u": 1,
+    "rank_u_w_for_w_outside": {
+     "0": 2,
+     "1": 3,
+     "2": 2
+    },
+    "lemma_R_holds": true
+   }
+  },
+  "lemma_R_holds_all": true,
+  "calls": 108
+ }
+}

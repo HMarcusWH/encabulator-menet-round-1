@@ -1,3 +1,12 @@
+> **Update (added in round 4).** Two parts of this page are superseded. Theorem C itself is unchanged.
+>
+> - **Lemma 3** cited Deré–Mainkar. Round 4 replaces the citation with a self-contained argument: Lemma R shows the
+>   vicinal down-sets are intrinsic, via the rank formula.
+> - **Lemma 4** used forbidden-subgraph theorems. Round 4 replaces it with a shortest-path argument.
+>
+> Both new lemmas are proved in Lean 4 with Mathlib. Round 4 also supplies the missing p = 3 profiles for n ≥ 6.
+> See [`round-4/H4`](../../round-4/H4/README.md).
+
 # H4, round 3: Conjecture B refuted, and Theorem C proved
 
 ## Summary

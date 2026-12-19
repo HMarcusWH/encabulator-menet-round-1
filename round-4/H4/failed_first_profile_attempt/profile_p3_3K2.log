@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "round-4/code/h4_r4.py", line 98, in <module>
+    pl = profile_batched(n, m, TL, p); ps = profile_batched(n, m, TG, p)
+  File "round-4/code/h4_r4.py", line 79, in profile_batched
+    A = L.tcall('applyTensorMode', Ten, 0, L.MT([list(v) for v in chunk]))   # shape [len, n, m]
+  File "round-4/code/h4_lib.py", line 31, in tcall
+    r = call('domain_call', {'domain': 'tensors', 'operation': op, 'args': list(args)})
+  File "round-4/code/h4_lib.py", line 28, in call
+    if r['isError']: raise RuntimeError((name, str(r['result'])[:300]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('domain_call', 'invalid tensor extent')

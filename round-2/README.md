@@ -1,3 +1,7 @@
+> **Erratum (added in round 4).** The H4 conjecture in the table below ("rigid ⇔ every component is threshold") is
+> false. Round 3 refuted it and proved the correct criterion, rigid ⇔ G threshold. See the
+> [master README](../README.md).
+
 # Round 2
 
 Round 2 began with a close study of the Encabulator; see [`ENCABULATOR_AUDIT.md`](ENCABULATOR_AUDIT.md). The

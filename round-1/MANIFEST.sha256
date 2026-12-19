@@ -15,6 +15,7 @@ ee434f6e474105b61c22b049447ef2abb3f14d34978de137ce6ecdb3fd47703f  ./H4/README.md
 56a19ab96a090f451d0c62a863d8bdcc1ae1b74a8d38e2b15c61fb551b6e85c9  ./H4/calls_h4.jsonl
 04ea82c7221e3c5977abf098f4bbbd485cf1e15aa467efe5bb25174f12bd18f0  ./H4/h4_cert.json
 df8d53d6f9ab051cf990d74899070053cdb197e584c94b130c453c6a349ba5a6  ./H4/h4_screen.json
+4f5009bd12b83f76571b31e30965af88fd8d514ba241d5de88b304adba05b263  ./README.md
 bcb9dc17be77956a963fe22f25d0a3791b205b2826b170734c1d184d790138d0  ./SIEGE_REPORT.md
 b09796d7a9e363c30b23b3a4e214491929c21a4d131a44b995aee9414a5735aa  ./TIMESTAMP_UTC
 278e8916dad3fa1f108752574445bcd5eee06a02b595cb42297d0da9bb207956  ./Track1/README.md
@@ -22,18 +23,6 @@ c0b6f8391235894d570741711f7cb8cfdb05abd6306e3cdc49879ef4d1e4587f  ./Track1/calls
 564af66ed72b264b6a07016e81fd8dce2790eae448d30b38fb41d633dec3fc97  ./Track1/t1_c7a_fix.json
 8490dca997dd0ec4275c36782ce2e192c619cd31ec464b513020ed078b44bded  ./Track1/t1_results.json
 ad3a3c49be03555e3290a252b4dfdfd81b36ef05f7a262829c44802fca341269  ./code/README.md
-0540c6456a4e2aa5c90c463f1d9b84f4f7341254001b8f9e208ba442d28c4d37  ./code/__pycache__/enc.cpython-313.pyc
-271b85285cd1d282e59618e698bddecb3fe909c6a46818d5154656caf9b420ec  ./code/__pycache__/h4_cert.cpython-313.pyc
-a21c2a1665a1cbd4f8827005a576b1512349d6f6674850b4c03ed0d977ae49d0  ./code/__pycache__/h4_screen.cpython-313.pyc
-df6be06db561d7ec8a0ebad1eb483f321c59a1f964ace5db152ad6ecbfa83ef7  ./code/__pycache__/resolve.cpython-313.pyc
-ff16651ffb9652a913219bb76f78a58d5bcb86787f2350acf21632ae819ba0ff  ./code/__pycache__/run_h1.cpython-313.pyc
-d31e4377d11855ce584a14aa44d4e813e1d197ebdc7a8e3251710b0d7eeeec87  ./code/__pycache__/run_h2.cpython-313.pyc
-313cb5881ba8a9a7643c4a1581526d6c28859d1822f18ce8abfc4f105244cc63  ./code/__pycache__/run_h2b.cpython-313.pyc
-02fd6e2af3a651f20b5d79ca11d0ceb48b28b5e232d6b078fa83407146ee9004  ./code/__pycache__/run_h3.cpython-313.pyc
-ab4c17f5ccf22fe22bd4c799c4557e5b6d11a11803e148d1753f7e4d5668a1fa  ./code/__pycache__/run_h3b.cpython-313.pyc
-7727f4c833286ff56952e38090aff42eec5c27d2d932da696075de2259bc5fdf  ./code/__pycache__/solve.cpython-313.pyc
-310fa99c81d4e8c3027775eefb308cd22440613e306663deb17cc9a60b80a24d  ./code/__pycache__/systems.cpython-313.pyc
-2c5fcc184b90105fb184f63682bdca76462687534adb47fa315798d8445e673f  ./code/__pycache__/t1.cpython-313.pyc
 856467eee8e01927ffe2bd58a233f2eb5e6e89bfca819ecd542ac01ba0cc0bf9  ./code/calls_probes.jsonl
 2f0fb270928957e3ab5713ee9e63308bbd25e2a20cee1610244d12a6b619c19e  ./code/enc.py
 a9c88e812e68cdf7f457dd0d73f656811c5d3dd8b38ba21e619ebaa9c6a6a55f  ./code/h4_cert.py
