@@ -1,0 +1,6 @@
+K1,3 non-unit elementary divisors {2: 6} predicted {2: 6}
+K1,4 non-unit elementary divisors {2: 20} predicted {2: 20}
+K1,5 non-unit elementary divisors {2: 45} predicted {2: 45}
+K1,6 non-unit elementary divisors {2: 84} predicted {2: 84}
+K1,7 non-unit elementary divisors {2: 140} predicted {2: 140}
+K1,8 non-unit elementary divisors {2: 216} predicted {2: 216}

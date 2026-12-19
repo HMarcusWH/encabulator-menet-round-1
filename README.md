@@ -63,6 +63,22 @@ Headline results:
 
 See [`round-2/README.md`](round-2/README.md).
 
+## Round 3
+
+[`round-3/`](round-3) attacks H4 again and explains the largest H3 jump. See [`round-3/README.md`](round-3/README.md).
+
+- **H4: round 2's Conjecture B is false.** 2K₂ has a non-standard flattening-trivial ℤ-form, even though both of its
+  components are threshold.
+- **H4: Theorem C.** n_G(ℤ) is flattening-SNF rigid if and only if G is a threshold graph. The proof gives, for
+  every non-threshold G and every prime p, an explicit non-standard ℤ-form. The construction is:
+  - certified by the Encabulator on 10 representative graphs;
+  - checked by our own code on all 980 non-threshold graphs with n ≤ 7.
+
+  One step cites Deré–Mainkar's description of Aut(n_G). For n ≤ 7 that step is backed by citation-free slice-rank
+  certificates.
+- **H3: Theorem S.** For a star K₁,ₖ, dim Z²₋₂ is k(k+1) when char ≠ 2 and k²(k+1)/2 when char = 2. This explains
+  G3-C = K₁,₆ (42 vs 126). It is certified by the Encabulator for k = 3 … 8.
+
 ## Licence
 
 Apache License 2.0; see `LICENSE`. This covers the repository's own content: the scripts, results, call logs and

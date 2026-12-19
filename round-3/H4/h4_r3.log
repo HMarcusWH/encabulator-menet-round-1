@@ -1,0 +1,24 @@
+2K2 p 2 Q integral True trivial True index 4 profile_differs True
+2K2 p 3 Q integral True trivial True index 9 profile_differs True
+P4 p 2 P integral True trivial True index 2 profile_differs True
+P4 p 3 P integral True trivial True index 3 profile_differs True
+C4 p 2 P integral True trivial True index 2 profile_differs True
+C4 p 3 P integral True trivial True index 3 profile_differs True
+calls 900
+bowtie p 2 P integral True trivial True index 2 profile_differs True
+bowtie p 3 P integral True trivial True index 3 profile_differs True
+P3+K2 p 2 Q integral True trivial True index 4 profile_differs True
+P3+K2 p 3 Q integral True trivial True index 9 profile_differs True
+calls 1432
+3K2 p 2 Q integral True trivial True index 4 profile_differs True
+3K2 p 3 Q integral True trivial True index 9 profile_differs None
+K3+K3 p 2 Q integral True trivial True index 4 profile_differs True
+K3+K3 p 3 Q integral True trivial True index 9 profile_differs None
+G4-A(C7) p 2 P integral True trivial True index 2 profile_differs True
+G4-A(C7) p 3 P integral True trivial True index 3 profile_differs None
+calls 1470
+G4-C(P7) p 2 P integral True trivial True index 2 profile_differs True
+G4-C(P7) p 3 P integral True trivial True index 3 profile_differs None
+G4-D p 2 P integral True trivial True index 2 profile_differs True
+G4-D p 3 P integral True trivial True index 3 profile_differs None
+calls 1372

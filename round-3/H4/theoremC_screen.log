@@ -1,0 +1,41 @@
+... 100
+... 200
+... 300
+... 400
+... 500
+... 600
+... 700
+... 800
+... 900
+{
+ "graphs": 1043,
+ "threshold": 63,
+ "non_threshold": 980,
+ "rule_P_adjacent": 633,
+ "rule_P_common_nbr": 318,
+ "rule_Q": 29,
+ "checks": {
+  "p=2": {
+   "F1_trivial": 980,
+   "obstruction_index_as_predicted": 980,
+   "profile_differs": 980,
+   "profile_same": 0,
+   "profile_skipped": 0
+  },
+  "p=3": {
+   "F1_trivial": 980,
+   "obstruction_index_as_predicted": 980,
+   "profile_differs": 980,
+   "profile_same": 0,
+   "profile_skipped": 0
+  },
+  "p=5": {
+   "F1_trivial": 980,
+   "obstruction_index_as_predicted": 980,
+   "profile_differs": 18,
+   "profile_same": 0,
+   "profile_skipped": 962
+  }
+ },
+ "failures": []
+}

@@ -1,0 +1,15 @@
+threshold 2 [(0, 1)] admissible 3 distinguished 0 
+threshold 3 [(0, 1), (0, 2)] admissible 14 distinguished 0 
+threshold 3 [(0, 1), (0, 2), (1, 2)] admissible 14 distinguished 0 
+threshold 4 [(0, 1), (0, 2), (0, 3)] admissible 65 distinguished 0 
+threshold 4 [(0, 1), (0, 2), (0, 3), (1, 2)] admissible 65 distinguished 0 
+threshold 4 [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3)] admissible 65 distinguished 0 
+threshold 4 [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)] admissible 65 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (2, 3)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 3)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4)] admissible 372 distinguished 0 
+threshold 5 [(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)] admissible 372 distinguished 0 
