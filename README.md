@@ -45,3 +45,9 @@ ENCABULATOR_PYTHON=/path/to/encabulator/venv/bin/python ENC_TRANSCRIPT=my_calls.
 ```
 
 Each script writes its results JSON into its problem folder. Compare it with the committed copy using `git diff`.
+
+## Licence
+
+Apache License 2.0; see `LICENSE`. This covers the repository's own content: the scripts, results, call logs and
+write-ups. The problem statements H1–H4 and the Track 1 audit belong to Julien Menet's `track2-sealed-v1.0`
+benchmark and his audit. They are summarised here only for reference and are not covered by this licence.
