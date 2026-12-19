@@ -1,0 +1,1930 @@
+[
+ {
+  "tag": "status",
+  "tool": "engine_status",
+  "args": {},
+  "ok": true,
+  "seconds": 5.4,
+  "response": {
+   "isError": false,
+   "result": {
+    "server": {
+     "name": "riemann-encabulator",
+     "title": "Riemann Encabulator 2",
+     "version": "0.2.1"
+    },
+    "python": "3.12.3",
+    "node_on_path": true,
+    "native_configured": true,
+    "stability_dependencies": true,
+    "backends": {
+     "base": true,
+     "native": true,
+     "reference": true,
+     "Node.js 22+": true,
+     "ENCABULATOR_VERIFIER": true,
+     "Linux with NumPy and SciPy": true,
+     "source": true,
+     "lean": true,
+     "research": true
+    },
+    "groups": {
+     "exact": [
+      {
+       "name": "exact_arithmetic",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "exact_interval",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "exact_matrix",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "exact_polynomial",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "signed_mobius_sums",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "threshold_determinant",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "discovery": [
+      {
+       "name": "check_recurrence",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "check_strategy",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "discover_recurrence",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "fit_recurrence",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "forecast_recurrence",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "solve_strategy",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "analytic": [
+      {
+       "name": "analytical_examples",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "eigenvalue_bracket",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "gaussian_weights",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "hidden_rank",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "prove_analysis",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "psd_budget",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "signed_comb",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "signed_sum",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "trace_rank",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "trace_rank_bound",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "verify_analysis",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "proofs": [
+      {
+       "name": "admit_proof",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "build_goal",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "plan_proof",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "show_goal",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "verify_native",
+       "requires": "ENCABULATOR_VERIFIER",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "verify_proof",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "research": [
+      {
+       "name": "graph_stack",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "prefix_continuations",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "replay_stability",
+       "requires": "Linux with NumPy and SciPy",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "rule90_intersection",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "rule90_spectrum",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "spectral_tail_rank",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "stability_certificate",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "stern_moments",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "composition": [
+      {
+       "name": "analysis_graph_batch",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "check_analysis_graph",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "check_quotient",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "compose_analysis",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "discover_quotient",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "positive_real_filter",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "replay_strategy",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "search_strategy",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "core_ops": [
+      {
+       "name": "core_atoms",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_characteristic",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_cookbook",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_dirichlet",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_eigenvalue",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_gram",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_hermite",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_hyperbola",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_inertia",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_integral",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_jensen",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_kernel_energy",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_laguerre",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_laplace",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_laurent",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_linear",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_moment_jet",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_moments",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_pick",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_polynomial",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_rank_check",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_residual",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_schur",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_shift",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_sparse_frequency",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_tree",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_weighted_gram",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_witness_check",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "profiles": [
+      {
+       "name": "arbitrary_arithmetic",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "arbitrary_ratio",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_arithmetic",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_gram",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_inertia",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_laplace",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_pick",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_poles",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "complex_solve",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "finite_mobius",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "finite_sphere",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "finite_threshold",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lattice_hermite",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lattice_homology",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lattice_module",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lattice_smith",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "multivariate_polynomial",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "multivariate_residue",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "multivariate_roots",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "multivariate_weight",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_dynamics",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_integral",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_interval",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_positive_definite",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_rectangle",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "validated_system",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "laws": [
+      {
+       "name": "historical_capability",
+       "requires": "research",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_analytic_batch",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_conjecture",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_filter",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_law_bank",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_observable",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_orbit",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_recurrence_study",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "native_transfer",
+       "requires": "native",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "formal": [
+      {
+       "name": "lean_export",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lean_receipts",
+       "requires": "source",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "lean_recurrence",
+       "requires": "lean",
+       "available": true,
+       "seconds": 180
+      },
+      {
+       "name": "lean_replay",
+       "requires": "lean",
+       "available": true,
+       "seconds": 180
+      }
+     ],
+     "studies": [
+      {
+       "name": "recheck_theorem",
+       "requires": "research",
+       "available": true,
+       "seconds": 45
+      },
+      {
+       "name": "replay_study",
+       "requires": "research",
+       "available": true,
+       "seconds": 420
+      },
+      {
+       "name": "screened_recurrence",
+       "requires": "research",
+       "available": true,
+       "seconds": 45
+      },
+      {
+       "name": "study_records",
+       "requires": "research",
+       "available": true,
+       "seconds": 45
+      }
+     ],
+     "contracts": [
+      {
+       "name": "core_contracts",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "core_replay",
+       "requires": "reference",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "engine_status",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ],
+     "domains": [
+      {
+       "name": "domain_call",
+       "requires": "Node.js 22+",
+       "available": true,
+       "seconds": 25
+      },
+      {
+       "name": "domain_catalog",
+       "requires": "base",
+       "available": true,
+       "seconds": 25
+      }
+     ]
+    },
+    "unavailable": {},
+    "available_tools": [
+     "admit_proof",
+     "analysis_graph_batch",
+     "analytical_examples",
+     "arbitrary_arithmetic",
+     "arbitrary_ratio",
+     "build_goal",
+     "check_analysis_graph",
+     "check_quotient",
+     "check_recurrence",
+     "check_strategy",
+     "complex_arithmetic",
+     "complex_gram",
+     "complex_inertia",
+     "complex_laplace",
+     "complex_pick",
+     "complex_poles",
+     "complex_solve",
+     "compose_analysis",
+     "core_atoms",
+     "core_characteristic",
+     "core_contracts",
+     "core_cookbook",
+     "core_dirichlet",
+     "core_eigenvalue",
+     "core_gram",
+     "core_hermite",
+     "core_hyperbola",
+     "core_inertia",
+     "core_integral",
+     "core_jensen",
+     "core_kernel_energy",
+     "core_laguerre",
+     "core_laplace",
+     "core_laurent",
+     "core_linear",
+     "core_moment_jet",
+     "core_moments",
+     "core_pick",
+     "core_polynomial",
+     "core_rank_check",
+     "core_replay",
+     "core_residual",
+     "core_schur",
+     "core_shift",
+     "core_sparse_frequency",
+     "core_tree",
+     "core_weighted_gram",
+     "core_witness_check",
+     "discover_quotient",
+     "discover_recurrence",
+     "domain_call",
+     "domain_catalog",
+     "eigenvalue_bracket",
+     "engine_status",
+     "exact_arithmetic",
+     "exact_interval",
+     "exact_matrix",
+     "exact_polynomial",
+     "finite_mobius",
+     "finite_sphere",
+     "finite_threshold",
+     "fit_recurrence",
+     "forecast_recurrence",
+     "gaussian_weights",
+     "graph_stack",
+     "hidden_rank",
+     "historical_capability",
+     "lattice_hermite",
+     "lattice_homology",
+     "lattice_module",
+     "lattice_smith",
+     "lean_export",
+     "lean_receipts",
+     "lean_recurrence",
+     "lean_replay",
+     "multivariate_polynomial",
+     "multivariate_residue",
+     "multivariate_roots",
+     "multivariate_weight",
+     "native_analytic_batch",
+     "native_conjecture",
+     "native_filter",
+     "native_law_bank",
+     "native_observable",
+     "native_orbit",
+     "native_recurrence_study",
+     "native_transfer",
+     "plan_proof",
+     "positive_real_filter",
+     "prefix_continuations",
+     "prove_analysis",
+     "psd_budget",
+     "recheck_theorem",
+     "replay_stability",
+     "replay_strategy",
+     "replay_study",
+     "rule90_intersection",
+     "rule90_spectrum",
+     "screened_recurrence",
+     "search_strategy",
+     "show_goal",
+     "signed_comb",
+     "signed_mobius_sums",
+     "signed_sum",
+     "solve_strategy",
+     "spectral_tail_rank",
+     "stability_certificate",
+     "stern_moments",
+     "study_records",
+     "threshold_determinant",
+     "trace_rank",
+     "trace_rank_bound",
+     "validated_dynamics",
+     "validated_integral",
+     "validated_interval",
+     "validated_positive_definite",
+     "validated_rectangle",
+     "validated_system",
+     "verify_analysis",
+     "verify_native",
+     "verify_proof"
+    ],
+    "ready": true,
+    "limits": {
+     "request_bytes": 262144,
+     "worker_result_bytes": 524288,
+     "worker_seconds": 25,
+     "parallel_workers": 2
+    },
+    "instructions": "Use reduced rational strings such as -3/5. Read encabulator://catalog and encabulator://examples/{name} for requirements and inputs. Retain the user's goal before planning a proof. A sample fit, stored result, conditional bound or open search is not an unconditional proof. Report domains, bounds and verification status."
+   }
+  }
+ },
+ {
+  "tag": "C8-finite",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 35,
+   "width": 4,
+   "mode": "anchored",
+   "scope": "finite"
+  },
+  "ok": true,
+  "seconds": 5.5,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 35,
+    "width": 4,
+    "mode": "anchored",
+    "length_scope": "finite",
+    "critical_length_limit": 144,
+    "constant": "22/3",
+    "certificate_rule": 35,
+    "reflected": false,
+    "dual_identities": 17,
+    "certificate_sha256": "61f44f1463c5c66fc912787a2cb7fbbdc7c0ad41ef1390581c4b66025a76383e"
+   }
+  }
+ },
+ {
+  "tag": "C8-cert-finite",
+  "tool": "stability_certificate",
+  "args": {
+   "rule": 35,
+   "width": 4,
+   "mode": "anchored",
+   "scope": "finite"
+  },
+  "ok": false,
+  "seconds": 0.3,
+  "response": {
+   "isError": true,
+   "result": "no archived finite certificate for this case"
+  }
+ },
+ {
+  "tag": "C8-all",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 35,
+   "width": 4,
+   "mode": "anchored",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.5,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 35,
+    "width": 4,
+    "mode": "anchored",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "22/3",
+    "certificate_rule": 35,
+    "reflected": false,
+    "dual_identities": 17,
+    "certificate_sha256": "77b7f2c836ed59ece1fa75998746854d41cdac935074c3b0d28ce022834d00f9"
+   }
+  }
+ },
+ {
+  "tag": "C8-all-best",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 35,
+   "width": 4,
+   "mode": "best",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.6,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 35,
+    "width": 4,
+    "mode": "best",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "13/3",
+    "certificate_rule": 35,
+    "reflected": false,
+    "dual_identities": 561,
+    "certificate_sha256": "bcc615cf5bb3a9bed95e8ebaa33758d4fb78a80f75b0861d97381ecbef355ec9"
+   }
+  }
+ },
+ {
+  "tag": "C8-kit",
+  "tool": "replay_study",
+  "args": {
+   "suite": "finite"
+  },
+  "ok": true,
+  "seconds": 5.5,
+  "response": {
+   "isError": false,
+   "result": {
+    "suite": "finite",
+    "status": "replayed",
+    "script": "research/kits/finite/replay.py",
+    "script_sha256": "c04426ce28bf7cbb98349e95772e246d4babbc331a0288bea50e07ab154eb6ad",
+    "output_sha256": "33ce8a3c368b1ac283f3a5a437b7021e60153070e333c0ef5d4329e1449d938c",
+    "output": "Finite stability: 14 original optima, Rule 35 at width four = 22/3, cache control passed\n",
+    "truncated": false
+   }
+  }
+ },
+ {
+  "tag": "C1-1860",
+  "tool": "prefix_continuations",
+  "args": {
+   "prefix": [
+    2,
+    6,
+    19,
+    45,
+    110,
+    282,
+    730
+   ],
+   "taps": [
+    -4,
+    -2,
+    0,
+    -2,
+    1
+   ],
+   "target": 1860
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "base": "1860",
+    "step": "231",
+    "excluded": null,
+    "target_possible": true
+   }
+  }
+ },
+ {
+  "tag": "C1-2091",
+  "tool": "prefix_continuations",
+  "args": {
+   "prefix": [
+    2,
+    6,
+    19,
+    45,
+    110,
+    282,
+    730
+   ],
+   "taps": [
+    -4,
+    -2,
+    0,
+    -2,
+    1
+   ],
+   "target": 2091
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "base": "1860",
+    "step": "231",
+    "excluded": null,
+    "target_possible": true
+   }
+  }
+ },
+ {
+  "tag": "C1-1861",
+  "tool": "prefix_continuations",
+  "args": {
+   "prefix": [
+    2,
+    6,
+    19,
+    45,
+    110,
+    282,
+    730
+   ],
+   "taps": [
+    -4,
+    -2,
+    0,
+    -2,
+    1
+   ],
+   "target": 1861
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "base": "1860",
+    "step": "231",
+    "excluded": null,
+    "target_possible": false
+   }
+  }
+ },
+ {
+  "tag": "C2-15-23-27",
+  "tool": "rule90_intersection",
+  "args": {
+   "times": [
+    15,
+    23,
+    27
+   ]
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "count": 4,
+    "fraction_of_first": "1/4",
+    "sites": [
+     -11,
+     -9,
+     9,
+     11
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m5",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 5
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "cofinite",
+    "modulus": 1,
+    "minima": [
+     0
+    ],
+    "conductor": 0,
+    "witness_times_hex": [
+     "0x3"
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m21",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 21
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "cofinite",
+    "modulus": 2,
+    "minima": [
+     0,
+     3
+    ],
+    "conductor": 2,
+    "witness_times_hex": [
+     "0x3",
+     "0xbb"
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m85",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 85
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "cofinite",
+    "modulus": 3,
+    "minima": [
+     0,
+     4,
+     5
+    ],
+    "conductor": 3,
+    "witness_times_hex": [
+     "0x3",
+     "0x2fb",
+     "0x17d43"
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m73",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 73
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "cofinite",
+    "modulus": 4,
+    "minima": [
+     0,
+     5,
+     2,
+     3
+    ],
+    "conductor": 2,
+    "witness_times_hex": [
+     "0x7",
+     "0x1baf",
+     "0x6f",
+     "0x377"
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m7",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 7
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "full_only",
+    "exponents": [
+     0
+    ],
+    "witness_times_hex": [
+     "0x1"
+    ]
+   }
+  }
+ },
+ {
+  "tag": "C3C4-m6",
+  "tool": "rule90_spectrum",
+  "args": {
+   "multiplier": 6
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "kind": "empty",
+    "exponents": []
+   }
+  }
+ },
+ {
+  "tag": "C5-k3-z2",
+  "tool": "stern_moments",
+  "args": {
+   "order": 3,
+   "depth": 6,
+   "weight": 2
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "terms": [
+     "1",
+     "3",
+     "21",
+     "147",
+     "1029",
+     "7203",
+     "50421"
+    ],
+    "first_depth": 0
+   }
+  }
+ },
+ {
+  "tag": "C5-k3-z1",
+  "tool": "stern_moments",
+  "args": {
+   "order": 3,
+   "depth": 6,
+   "weight": 1
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "terms": [
+     "1",
+     "2",
+     "10",
+     "56",
+     "316",
+     "1784",
+     "10072"
+    ],
+    "first_depth": 0
+   }
+  }
+ },
+ {
+  "tag": "C5-k3-z0",
+  "tool": "stern_moments",
+  "args": {
+   "order": 3,
+   "depth": 6,
+   "weight": 0
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "terms": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "first_depth": 0
+   }
+  }
+ },
+ {
+  "tag": "C5-k3-z3",
+  "tool": "stern_moments",
+  "args": {
+   "order": 3,
+   "depth": 6,
+   "weight": 3
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "terms": [
+     "1",
+     "4",
+     "34",
+     "280",
+     "2308",
+     "19024",
+     "156808"
+    ],
+    "first_depth": 0
+   }
+  }
+ },
+ {
+  "tag": "C5-k3-z-1",
+  "tool": "stern_moments",
+  "args": {
+   "order": 3,
+   "depth": 6,
+   "weight": -1
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "terms": [
+     "1",
+     "0",
+     "-6",
+     "-24",
+     "-60",
+     "-96",
+     "-24"
+    ],
+    "first_depth": 0
+   }
+  }
+ },
+ {
+  "tag": "C6-w11",
+  "tool": "graph_stack",
+  "args": {
+   "width": 11,
+   "masks": [
+    5,
+    199,
+    341
+   ]
+  },
+  "ok": true,
+  "seconds": 0.4,
+  "response": {
+   "isError": false,
+   "result": {
+    "all_heights": false,
+    "word": [
+     199,
+     5,
+     341,
+     199
+    ],
+    "Z": 23,
+    "layers": 5
+   }
+  }
+ },
+ {
+  "tag": "C7-original",
+  "tool": "spectral_tail_rank",
+  "args": {
+   "n": 4,
+   "p": 1,
+   "signal_cap": "3",
+   "trace_floor": "12",
+   "budget": "84",
+   "tail": "0"
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rank": 3,
+    "goal": {
+     "n": 4,
+     "p": 1,
+     "a": "3",
+     "T": "12",
+     "budget": "84",
+     "tail": "0",
+     "power": 2,
+     "other": []
+    },
+    "certificate": {
+     "rank": 3,
+     "attain": [
+      [
+       1,
+       "9"
+      ],
+      [
+       3,
+       "1"
+      ]
+     ],
+     "exclude": [
+      [
+       1,
+       "9"
+      ],
+      [
+       2,
+       "3/2"
+      ],
+      [
+       1,
+       "0"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ {
+  "tag": "C7-tail-0.343145",
+  "tool": "spectral_tail_rank",
+  "args": {
+   "n": 4,
+   "p": 1,
+   "signal_cap": "3",
+   "trace_floor": "12",
+   "budget": "84",
+   "tail": "343145/1000000"
+  },
+  "ok": false,
+  "seconds": 0.3,
+  "response": {
+   "isError": true,
+   "result": "expected a reduced rational"
+  }
+ },
+ {
+  "tag": "C7-tail-0.343146",
+  "tool": "spectral_tail_rank",
+  "args": {
+   "n": 4,
+   "p": 1,
+   "signal_cap": "3",
+   "trace_floor": "12",
+   "budget": "84",
+   "tail": "171573/500000"
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rank": 1,
+    "goal": {
+     "n": 4,
+     "p": 1,
+     "a": "3",
+     "T": "12",
+     "budget": "84",
+     "tail": "171573/500000",
+     "power": 2,
+     "other": []
+    },
+    "certificate": {
+     "rank": 1,
+     "attain": [
+      [
+       1,
+       "4328427/500000"
+      ],
+      [
+       1,
+       "3"
+      ],
+      [
+       2,
+       "171573/1000000"
+      ]
+     ],
+     "exclude": [
+      [
+       1,
+       "5828427/500000"
+      ],
+      [
+       3,
+       "57191/500000"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ {
+  "tag": "C7-billion",
+  "tool": "hidden_rank",
+  "args": {
+   "n": 1000000000,
+   "p": 100,
+   "a": "100",
+   "T": "100",
+   "F": "1/100"
+  },
+  "ok": true,
+  "seconds": 0.3,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "established",
+    "target": "246637a950776ed7dfc8b4e59d408622d4c53cb4d148a67a2b2de434b4f8c92f",
+    "unique_goals": 1,
+    "requested_goals": 1,
+    "results": [
+     {
+      "kind": "hidden-rank",
+      "status": "established",
+      "feasible": true,
+      "minimum_rank": 999900,
+      "diagonal_blocks": [
+       [
+        999900,
+        "1/10000"
+       ],
+       [
+        100,
+        "1/10000"
+       ],
+       [
+        999000000,
+        "0"
+       ]
+      ],
+      "used_energy": "1/100",
+      "excluded_through_rank": 999899,
+      "strict_energy_gap": "1/99999900"
+     }
+    ],
+    "goal": {
+     "kind": "hidden-rank",
+     "n": 1000000000,
+     "p": 100,
+     "a": "100",
+     "T": "100",
+     "F": "1/100"
+    },
+    "evidence": {
+     "format": "encabulator/analysis/1",
+     "target": "246637a950776ed7dfc8b4e59d408622d4c53cb4d148a67a2b2de434b4f8c92f",
+     "proofs": {
+      "246637a950776ed7dfc8b4e59d408622d4c53cb4d148a67a2b2de434b4f8c92f": {
+       "rank": 999900,
+       "signal_trace": "9999/100",
+       "dual": [
+        "100/999999",
+        "100/999999"
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "tag": "C10-43-2-anchored",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 43,
+   "width": 2,
+   "mode": "anchored",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.5,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 43,
+    "width": 2,
+    "mode": "anchored",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "2",
+    "certificate_rule": 43,
+    "reflected": false,
+    "dual_identities": 1,
+    "certificate_sha256": "73ecb4cf4a9452442c590267f85e9a8207b2e91ceeb1b49bade2b39a56ec5df5"
+   }
+  }
+ },
+ {
+  "tag": "C10-43-3-best",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 43,
+   "width": 3,
+   "mode": "best",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.5,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 43,
+    "width": 3,
+    "mode": "best",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "5/3",
+    "certificate_rule": 43,
+    "reflected": false,
+    "dual_identities": 13,
+    "certificate_sha256": "9cee02a00e519ddd767b7f118aedda29c7cebee2cf57dc1e6f77463e64ce5900"
+   }
+  }
+ },
+ {
+  "tag": "C10-14-5-anchored",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 14,
+   "width": 5,
+   "mode": "anchored",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.9,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 14,
+    "width": 5,
+    "mode": "anchored",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "11",
+    "certificate_rule": 14,
+    "reflected": false,
+    "dual_identities": 177,
+    "certificate_sha256": "6934065a9b7480a96f802887ba149dfdd91c771cf129831e56104db192fa1db8"
+   }
+  }
+ },
+ {
+  "tag": "C10-35-4-best",
+  "tool": "replay_stability",
+  "args": {
+   "rule": 35,
+   "width": 4,
+   "mode": "best",
+   "scope": "all"
+  },
+  "ok": true,
+  "seconds": 0.6,
+  "response": {
+   "isError": false,
+   "result": {
+    "status": "verified",
+    "rule": 35,
+    "width": 4,
+    "mode": "best",
+    "length_scope": "all",
+    "critical_length_limit": null,
+    "constant": "13/3",
+    "certificate_rule": 35,
+    "reflected": false,
+    "dual_identities": 561,
+    "certificate_sha256": "bcc615cf5bb3a9bed95e8ebaa33758d4fb78a80f75b0861d97381ecbef355ec9"
+   }
+  }
+ },
+ {
+  "tag": "C10-kit",
+  "tool": "replay_study",
+  "args": {
+   "suite": "stability"
+  },
+  "ok": true,
+  "seconds": 3.0,
+  "response": {
+   "isError": false,
+   "result": {
+    "suite": "stability",
+    "status": "replayed",
+    "script": "research/kits/stability/replay.py",
+    "script_sha256": "92d42b47618ff6570a82ca0f82d5c3a7855909e768d0d2521277e1f0e4d6b0bb",
+    "output_sha256": "6a05d7e39eda3423318f5fbd8b1dc5f6b71169fc9f550d37d7d676f9e409ef71",
+    "output": "width 2: 31 finite, 3 infinite\nanchored 12=2 14=2 15=2 34=2 35=2 42=2 43=2 48=2 49=2 51=2 59=2 68=2 84=2 85=2 112=2 113=2 115=2 140=4 142=4 143=2 171=2 187=2 196=4 206=4 207=2 212=4 213=2 220=4 221=2 241=2 243=2\nbest 12=1 14=1 15=1 34=1 35=1 42=1 43=1 48=1 49=1 51=1 59=1 68=1 84=1 85=1 112=1 113=1 115=1 140=2 142=2 143=1 171=1 187=1 196=2 206=2 207=1 212=2 213=1 220=2 221=1 241=1 243=1\nwidth 3: 24 finite, 10 infinite\nanchored 12=3 14=3 34=3 35=3 43=5/2 48=3 49=3 59=7/2 68=3 84=3 113=5/2 115=7/2 140=6 142=12 143=7/2 187=7/2 196=6 206=6 207=7/2 212=12 213=7/2 220=6 221=7/2 243=7/2\nbest 12=7/4 14=7/4 34=7/4 35=7/4 43=5/3 48=7/4 49=7/4 59=7/4 68=7/4 84=7/4 113=5/3 115=7/4 140=3 142=6 143=7/4 187=7/4 196=3 206=3 207=7/4 212=6 213=7/4 220=3 221=7/4 243=7/4\nwidth 4: 12 finite, 22 infinite\nanchored 14=8 35=22/3 43=6 49=22/3 59=26/3 84=8 113=6 115=26/3 142=14 143=8 212=14 213=8\nbest 14=4 35=13/3 43=3 49=13/3 59=13/3 84=4 113=3 115=13/3 142=7 143=4 212=7 213=4\nwidth 5: 12 finite, 22 infinite\nanchored 14=11 35=84/5 43=39/4 49=84/5 59=52/3 84=11 113=39/4 115=52/3 142=20 143=11 212=20 213=11\n14 finite certificates accepted, 3 strict decreases\n74 proofs, 4766 exact dual identities, 146 sharp values\n370 mutations rejected, 8154 transport checks\n",
+    "truncated": false
+   }
+  }
+ },
+ {
+  "tag": "kits-all",
+  "tool": "replay_study",
+  "args": {
+   "suite": "kits"
+  },
+  "ok": true,
+  "seconds": 47.4,
+  "response": {
+   "isError": false,
+   "result": {
+    "suite": "kits",
+    "status": "replayed",
+    "script": "research/kits/replay.py",
+    "script_sha256": "adf4a6a828bebcb664c9ec46017c532241377d0dae1110acf0b9a44acf463148",
+    "receipt": {
+     "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+     "sha256": {
+      "companions/discovery/analysis/minrank.py": "2fdf29ac2811272bf3a3b82ed2806c97b482641713e48f8c28615034c76c0eff",
+      "companions/discovery/discover.py": "163c05ac8d31b93261c0d9a2c884bd989cb9e1061d59d590e65302efd8429399",
+      "companions/discovery/verify.py": "bb6b89b96df24b1ee022c48ee5f8480b40cb3464704359f838e3ca521232aba4",
+      "qa/integration/filter/negative.json": "fc98984da867513b9c54fc53dd6f0ef7af09fe9ac0f4e69d25dbba439081699b",
+      "qa/integration/filter/positive.json": "ccaf8fc89d929d03b59d3731cdd7cfb914aac583bd890bbe7b0b09a3cc4fb521",
+      "qa/integration/filter/receipts.json": "c18348af06885882e6ea82feb1cb64a3c3c8fe3aac2f0663ac51ae84b1ff9556",
+      "qa/integration/filter/tie.json": "de880af748279776cba508d4d803ffe9eecd97dd1e65fc8aeeba505f784ab630",
+      "research/accumulation/analysis/controls.csv": "355998dc45e0d078b8821df474e229e4347191c77b582569a334cba5e79ec79d",
+      "research/accumulation/analysis/decisions.csv": "47f795772832ac090de13569f4ac310df08dc329d5fe6395ac2ea8bac19ce704",
+      "research/accumulation/analysis/growth.csv": "c3768ff1caebd6a656cfbee3a9e27e6c7d7edae16014d91c667c87304ca59e94",
+      "research/accumulation/analysis/transfers.csv": "c82008ac64eb6b2bf1520a537b0e51cce0cca8121d61ead046ca1a613a5c7af1",
+      "research/accumulation/ca/SEARCH.sha256": "0629b7fe85d63d4c40c1fd29efe85aaf2f40059a3be1ce7cc0b565e9327cba2e",
+      "research/accumulation/ca/certificates.json": "444fa76a476e970974fd34145da66cfa53ef82197533038c2a542f594bb76b18",
+      "research/accumulation/ca/discover.py": "a2d4973b63c035289b79bd2fb68bd346b42e5432eeba91f3340feb88a696eb40",
+      "research/accumulation/ca/verify.py": "0afe3897fbf5a9dca23602c5b30c104cf58416b42dba9b189f08090923c4a834",
+      "research/autonomous/cases.csv": "f80a37391dd3073c8c8cc5c9f4966efd352f7458fd3da71883bf193c9fd0bb9f",
+      "research/autonomous/order-results.json": "5748c1ef447ed529bdea871a4cb8d02956bb148d3e3ba3999bd4fd8b1b9fe16e",
+      "research/kits/archive/inputs.json": "07a3bc270e0a8d46f69f9cc6886c6e7d4fce19ec470e678312b1026e12fc77a2",
+      "research/kits/archive/prefixes.py": "be1bea1e30ee2afa3e355233cd20aa93be930176eb3141b99d27a3a6caee0123",
+      "research/kits/archive/replay.py": "96ad9baf2e77bef1306c38f8d82112044976565c66921f37d78ab3e0ada0c5f2",
+      "research/kits/finite/replay.py": "c04426ce28bf7cbb98349e95772e246d4babbc331a0288bea50e07ab154eb6ad",
+      "research/kits/graphs/census.py": "0b1f19659fed3c4e2082c2d791ce6446f4ae2bc0587f4f155a300ca069a2eaf1",
+      "research/kits/graphs/replay.py": "8cb0e68c6620dda7daf0ec87658fbdcb27c2a2b2141cf185b2920e0d64150893",
+      "research/kits/graphs/results.json": "9b8d97f8a3e24dee215251e650668d6a5205e1a5c4e6baf14a04c8ba20fa008e",
+      "research/kits/overlap/geometry.py": "129541c2bcc5f77646c21790009a735695112517414386acc1ec666cd9ec9c3c",
+      "research/kits/overlap/laws.jsonl": "0357d019bfd6e95da257bd9791114fdf538de96a13f4ec7b70cd0f16eeb44660",
+      "research/kits/overlap/panel.py": "7aa492a08392b73ab5fc71d3fcdcb9fc186b2214c8bed0f0379da3c02ad31c43",
+      "research/kits/overlap/replay.py": "fa3d0883a82701c160befafca6c08b4f81c976ab7f3db5db002f367f575ded63",
+      "research/kits/replay.py": "adf4a6a828bebcb664c9ec46017c532241377d0dae1110acf0b9a44acf463148",
+      "research/kits/requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "research/kits/spectral/examples.json": "17fffa355f773e03bd082b6072a63998d258f973165aeb76f4585f8eb34cff79",
+      "research/kits/spectral/replay.py": "f46a8d29f8086d7606c6bc34827a9982280c9632c8b7787fda09866999a6b3fd",
+      "research/kits/spectral/spectrum.py": "b61d7d5ac4c0c419782b1e7577c2b49ce4fd7fd78b101857f6211cd89f0b5878",
+      "research/kits/stability/proofs/r2-anchored-1.json": "508dc6a2824c858db3bde6e667277feeb24be680390246b75e34df10f2935043",
+      "research/kits/stability/proofs/r2-best-1.json": "019fadef0eaf547a587efc1fec65b113e5322287b3b4d656567f26690c744a5c",
+      "research/kits/stability/proofs/r3-anchored-1.json": "66e3691ec10865ce37e18c4e076897db8b22e787482325cc6f17fa4ae8897783",
+      "research/kits/stability/proofs/r3-best-1.json": "17da0e1a5eac07f507179651a379e7d87be8a2031aa467d07e696a1d83f9aed9",
+      "research/kits/stability/proofs/r4-anchored-1.json": "f12ed8d4361e548be2c15469d7757d45ac439e1d7f4341484b6cff75a0ee8345",
+      "research/kits/stability/proofs/r4-best-1.json": "765ff557876838c768d3c6515554b0b60ec776102ff49774c42d20522de6b3eb",
+      "research/kits/stability/proofs/r4-best-2.json": "77cc452527a6a03c7e01f65575f94da26387f9b42f910defcc0e09488f5e3424",
+      "research/kits/stability/proofs/r4-best-3.json": "6c2d17c81a4fee1d39189c8b0faea3465554a0433bf2a32fd3cba7238e06a688",
+      "research/kits/stability/proofs/r5-anchored-1.json": "facc02f5b1962f90dfdb95ffbd37ef6430bef9d7b321a1bf8265299fb2b2338f",
+      "research/kits/stability/proofs/r5-anchored-2.json": "fcaa2655744ad87e90caec0c0dcc359948d610cae75913386ab983422d8d3782",
+      "research/kits/stability/proofs/r5-anchored-3.json": "c1960d015aa7cde767a72f6e9d177fbf88064be5df19fb6caf7d14fef2414c7e",
+      "research/kits/stability/replay.py": "92d42b47618ff6570a82ca0f82d5c3a7855909e768d0d2521277e1f0e4d6b0bb",
+      "research/kits/stability/search.py": "b308e76b97312c8d3b2fc9af64bbf51ec9769a5f1188796bb922e56023a2bd5d",
+      "research/recurrence-benchmarks/controls/corruption.json": "bdcf356b0b5e79de73ad5087696ff4040a5f12b9c942ac59a30734a0bed2a74b",
+      "research/recurrence-benchmarks/controls/sparse.json": "eba74146a00534d2708a2c74bf03d14b517c3a0c8b9f1b533aed8ff3eabffcce",
+      "research/recurrence-benchmarks/short/ambiguous.json": "6c2cbb3b4a9784ee7f38676805b57705bd167a2ace91630a8d11285a385840d8",
+      "research/theorems/data/private.json": "3f68ecda40e88b96dcebb133c367e12ce6e0defbd58d51d58e0084dce5ee837c",
+      "research/theorems/data/public.json": "6b576f0b2666cc4694787f34e1363843f1a3e4f22e94396c77bbc97b900423d0",
+      "research/theorems/data/registry.json": "9b3bc57498f280ccaa5f581c5e81fae10abaa79b567cd756819829dd7c31778e"
+     },
+     "checks": [
+      {
+       "args": [
+        "-IB",
+        "research/kits/archive/replay.py"
+       ],
+       "stdout": "Structure: 144 records, strict reductions 46/61 original and 61/61 confirmation\nTheorems: 384 judgments, 270 proof mutations rejected, native 50/71\nAccumulation: 44 snapshots and 20 controls, G10 29/27/34/47, full solves 50/50\nControls: sparse law, 12 corruption cases and three exact filter optima\nShort prefixes: 250 pairs, {'proper lattice': 82, 'rational exclusion': 60, 'lattice exclusion': 0, 'unit gap': 38}\n"
+      },
+      {
+       "args": [
+        "-IB",
+        "research/kits/overlap/replay.py",
+        "--discover"
+       ],
+       "stdout": "Rule 90: 71566 pair, triple and four-row intersections checked by direct XOR\n130 geometric multiplier constructions, 27 exact spectra checked\n247 non-Mersenne spectra through 511, 741 prefix witnesses and 510 extremes checked\n84 weighted Stern series, 36 coefficients each, 672 determinant checks\n88 models, 64 distinct sequences, 4 follow-ups, 6813 residuals, 1320 mutations rejected\n"
+      },
+      {
+       "args": [
+        "-IB",
+        "research/kits/graphs/replay.py"
+       ],
+       "stdout": "width 5 families 1 cutoff 2 failures [3, 0, 0] quotients 2\nwidth 7 families 3 cutoff 4 failures [7, 13, 0] quotients 8\nwidth 11 families 29 cutoff 10 failures [110, 1669, 51] quotients 120\n"
+      },
+      {
+       "args": [
+        "-IB",
+        "research/kits/spectral/replay.py"
+       ],
+       "stdout": "original 3\nleak 1\nmultiple 2\ncubic 3\novercomplete 1\nincompatible infeasible\noriginal_billion 999900\nleak_billion 980001\nMutations rejected 28\nInverse leakage comparisons 8568\nOriginal hidden-rank cases checked 4403\nCapacities checked against all subsets and scalar slots 1437\n"
+      },
+      {
+       "args": [
+        "-IB",
+        "research/kits/finite/replay.py"
+       ],
+       "stdout": "Finite stability: 14 original optima, Rule 35 at width four = 22/3, cache control passed\n"
+      },
+      {
+       "args": [
+        "-IB",
+        "research/kits/stability/replay.py",
+        "--direct"
+       ],
+       "stdout": "308880 length-16 direct probes, all 12 defects equal one\nwidth 2: 31 finite, 3 infinite\nanchored 12=2 14=2 15=2 34=2 35=2 42=2 43=2 48=2 49=2 51=2 59=2 68=2 84=2 85=2 112=2 113=2 115=2 140=4 142=4 143=2 171=2 187=2 196=4 206=4 207=2 212=4 213=2 220=4 221=2 241=2 243=2\nbest 12=1 14=1 15=1 34=1 35=1 42=1 43=1 48=1 49=1 51=1 59=1 68=1 84=1 85=1 112=1 113=1 115=1 140=2 142=2 143=1 171=1 187=1 196=2 206=2 207=1 212=2 213=1 220=2 221=1 241=1 243=1\nwidth 3: 24 finite, 10 infinite\nanchored 12=3 14=3 34=3 35=3 43=5/2 48=3 49=3 59=7/2 68=3 84=3 113=5/2 115=7/2 140=6 142=12 143=7/2 187=7/2 196=6 206=6 207=7/2 212=12 213=7/2 220=6 221=7/2 243=7/2\nbest 12=7/4 14=7/4 34=7/4 35=7/4 43=5/3 48=7/4 49=7/4 59=7/4 68=7/4 84=7/4 113=5/3 115=7/4 140=3 142=6 143=7/4 187=7/4 196=3 206=3 207=7/4 212=6 213=7/4 220=3 221=7/4 243=7/4\nwidth 4: 12 finite, 22 infinite\nanchored 14=8 35=22/3 43=6 49=22/3 59=26/3 84=8 113=6 115=26/3 142=14 143=8 212=14 213=8\nbest 14=4 35=13/3 43=3 49=13/3 59=13/3 84=4 113=3 115=13/3 142=7 143=4 212=7 213=4\nwidth 5: 12 finite, 22 infinite\nanchored 14=11 35=84/5 43=39/4 49=84/5 59=52/3 84=11 113=39/4 115=52/3 142=20 143=11 212=20 213=11\n14 finite certificates accepted, 3 strict decreases\n74 proofs, 4766 exact dual identities, 146 sharp values\n370 mutations rejected, 8154 transport checks\n"
+      }
+     ],
+     "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+     }
+    },
+    "output_sha256": "de6902b78d6fa29a0e9d58145367cbb714816d496192eadaa70f33d519e6c8cc"
+   }
+  }
+ }
+]
