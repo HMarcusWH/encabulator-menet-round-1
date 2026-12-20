@@ -1,0 +1,2 @@
+# The five sealed manifests cover the original bytes, including line endings.
+/round-[1-5]/** -text
