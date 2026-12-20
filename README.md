@@ -13,11 +13,46 @@ The problems come from two papers:
 All five rounds use riemann-encabulator 0.2.1, commit `2892cf71cf63761d4708c6916f24db4555e79e42`. Earlier kit
 (round 0, public): [encabulator-menet-benchmark](https://github.com/HMarcusWH/encabulator-menet-benchmark).
 
+## Unsealed results and independent audit
+
+On 20 December 2026 Julien Menet reported that **all four targets matched his sealed key**.
+He reviewed the [original submission at f483200](https://github.com/HMarcusWH/encabulator-menet-round-1/blob/f48320035b9a010460fe9bd77fe7e7cb783cfeaa/round-5/SUBMISSION.md)
+under MESHUGAH-1.2. The workflow combined Encabulator computations, custom Python, mathematical reasoning and Lean.
+
+| Target | Comparison with the key | Independent checks |
+| --- | --- | --- |
+| H1 | Universal decomposition and dimension formula agree | Menet rebuilt the Lean decomposition and uniqueness proofs and checked K₂ over F₂. The dimension formula follows as a corollary. |
+| H2 | Four Smith forms and 7/7 derivation dimensions agree | Exact integer checks and a prose review of the preorder and torsion argument |
+| H3 | 25/25 dimensions agree, including jumps at 2 and 3 | Menet checked the Block Theorem against direct cohomology calculations in 149 graph cases and accepted the proof excluding jumps at primes ≥ 5 at L3. |
+| H4 | 4/4 verdicts agree. Only G4-B is rigid. | Menet verified the three witnesses and accepted Theorem C at L3, with additional tests on 24 non-threshold graphs. |
+
+The H4 certificates use different witnesses and contractions from the key. Our histograms count ranks of
+adjoint maps for nonzero vertex vectors. The key counts ranks of alternating forms over edge covectors,
+including zero. The [certificates](round-1/H4/README.md) establish the same classifications.
+
+**Audit limits.** Menet reported zero P0 or P1 defects and one P2 Windows path issue, corrected in
+[the verifier](verify_repo.py). He reviewed the round 4 and 5 Lean sources and axiom logs without a fresh
+Mathlib build. He audited the Git commit directly and did not verify separate tarball bytes. His formal
+audit status remains incomplete. The mutation checks rejected ten altered claims, including one Lean
+mutation. One additional change preserved the measured dimension.
+
+The released key matched the [original SHA-256 commitment](round-5/audit/manifest_check.txt)
+`1ea83266762ff09c6df82f125ec7eff18cd6c643be3da28dd3275eb694bc995c`.
+If you have the original key, run `python3 verify_repo.py --key /path/to/SEALED_ANSWER_KEY.md`
+to check its bytes. The key and external report are separate from the public submission.
+All five round directories preserve the submitted files and their historical status labels.
+
+**Track 1.** Menet accepted [all four certificate findings](round-1/Track1/README.md).
+The supplied YAML lists nine mutants, uses placeholder digests, assigns M-T1-10 to the wrong claim
+and provides no mutant targeting C9 or C10. Its reported 12/12 cannot be established from that file.
+Our Linux replay recovered the Rule 35 finite bound of 22/3 through length 144. Menet could not run
+that case on Windows. The Stern proof needed a change in the order of the resolvent factors.
+
 ## In one minute
 
 - **H1 is settled in Lean.** In characteristic 2 the quasi-centroid is Comm ⊕ leaf shifts, for every finite simple
   graph. The proof is a universal Lean 4 proof on Menet's own library.
-- **H4 is solved in general, not just for the four instances.** n_G(ℤ) is flattening-SNF rigid **if and only if G is
+- **H4 generalizes to graphs without isolated vertices.** n_G(ℤ) is flattening-SNF rigid **if and only if G is
   a threshold graph**. So G4-B is rigid, and G4-A, G4-C and G4-D are not. Along the way, our own round-2 conjecture
   was refuted by 2K₂.
 - **H2 is proved.** The flattening Smith forms are proved in Lean for every hypergraph: (1^{n≥1}, 0, …) for F₁–F₃
@@ -25,11 +60,6 @@ All five rounds use riemann-encabulator 0.2.1, commit `2892cf71cf63761d4708c6916
 - **H3 is computed exactly and fully explained.** All 25 dimensions are certified. The round-5 **Block Theorem**
   writes dim H²₋₂ of *any* graph as a sum of tiny local blocks. It gives a closed formula over ℚ, and shows jumps
   can only happen at p = 2 and 3. Every holdout number, and every jump, now has a named cause.
-- **The submission bundle is ready.** [`round-5/SUBMISSION.md`](round-5/SUBMISSION.md) is the answer sheet the
-  protocol asks for. Every L3 candidate has been through our own adversarial referee pass, and protocol §1
-  compliance is logged in [`round-5/audit/`](round-5/audit).
-- **Track 1 replays.** All 10 headline claims of the audit reproduce. We also report defects in the audit's own
-  mutation certificate.
 - **One idea runs through all of it:** the vicinal preorder w ≼ u ⇔ N(w)∖{u} ⊆ N(u).
 
 ## How to read this repository
@@ -54,25 +84,25 @@ Proof levels follow Menet's protocol:
 | L2 | certified exact instances |
 | L1 | uncertified computation or search |
 
-"L3 candidate" means a complete prose proof that has passed our own adversarial referee pass
-([round-5/audit/REFEREE_PASS.md](round-5/audit/REFEREE_PASS.md)) but not yet the benchmark's own.
+“L3 candidate” marks a [self-reviewed proof](round-5/audit/REFEREE_PASS.md) without a separate
+external grade recorded here. L4 describes formal coverage. See the audit above for independent rebuilds.
 
 | Result | Statement | Evidence | Home |
 |---|---|---|---|
 | **H1** | char K = 2: φ is a quasi-centroid of n_G ⇔ φ = ψ + (leaf shifts) with ψ commuting; the split is unique | **L4** (Lean 4, 0 `sorry`, standard axioms) | [round-2/H1](round-2/H1/README.md) |
 | **H2 SNFs** | for every 3-uniform hypergraph: SNF(F₁) = SNF(F₂) = SNF(F₃) = (1^{n≥1}, 0, …), where n≥1 counts the non-isolated vertices, and SNF(F₄) = (1^m) | **L4** (round 5) + L2 for all 7 | [round-5/H2](round-5/H2/README.md) |
-| **H2 Der₀** | dim Der₀ = n + #{(i,j) : i ≠ j, i ≽ j} over every field, where i ≽ j ⇔ every edge e ∋ j with i ∉ e has (e∖{j})∪{i} ∈ E. No torsion over ℤ | L3 candidate (torsion step repaired in round 5); ≽ is a preorder in **L4**; L2 for all 7; L1 on 2,839 hypergraphs | [round-4/H2](round-4/H2/README.md), [round-5/H2](round-5/H2/README.md) |
-| **Theorem A** | G has no isolated vertices and is threshold ⇒ every flattening-trivial graded ℤ-form of n_G is standard | L3 candidate + L2 shears | [round-2/H4](round-2/H4/README.md) |
+| **H2 Der₀** | dim Der₀ = n + #{(i,j) : i ≠ j, i ≽ j} over every field, where i ≽ j ⇔ every edge e ∋ j with i ∉ e has (e∖{j})∪{i} ∈ E. No torsion over ℤ | L3 (torsion step repaired in round 5); ≽ is a preorder in **L4**; L2 for all 7; L1 on 2,839 hypergraphs | [round-4/H2](round-4/H2/README.md), [round-5/H2](round-5/H2/README.md) |
+| **Theorem A** | G has no isolated vertices and is threshold ⇒ every flattening-trivial graded ℤ-form of n_G is standard | L3 + L2 shears | [round-2/H4](round-2/H4/README.md) |
 | **2K₂** | counterexample to Conjecture B: threshold components, yet not rigid | L2 | [round-3/H4](round-3/H4/README.md) |
-| **Theorem C** | G without isolated vertices: n_G(ℤ) is flattening-SNF rigid ⇔ G is threshold | L3 candidate, self-contained; Lemma R and the case split in **L4**; L2 for 10 representatives; L1 for all 980 non-threshold graphs with n ≤ 7 | [round-4/H4](round-4/H4/README.md) |
+| **Theorem C** | G without isolated vertices: n_G(ℤ) is flattening-SNF rigid ⇔ G is threshold | L3, self-contained; Lemma R and the case split in **L4**; L2 for 10 representatives; L1 for all 980 non-threshold graphs with n ≤ 7 | [round-4/H4](round-4/H4/README.md) |
 | **Lemma R** | u ∈ S and ρ(S) ≤ deg u ⇒ S ⊆ ↓u; and ρ(↓u) = deg u, where ρ(S) = \|N[S]\| − c(G[S]) | **L4**; L2 for 10 graphs; L1 for 1,043 graphs | [round-4/H4](round-4/H4/README.md) |
 | **Theorem S** | star K₁,ₖ: dim H²₋₂ = k(k+1) if char ≠ 2, and k²(k+1)/2 if char = 2 | L3 candidate (re-derived in round 5 as a corollary of the Block Theorem) + L2 for k = 3 … 8 | [round-3/H3](round-3/H3/README.md) |
 | **Support Lemma** | in a weight −2 cocycle, the v_c-coefficient of φ(v_b, e) vanishes unless c ≼ b, and φ on E×E is determined by φ on V×E | L3 candidate; L1: reduced system = full system on all 155 graphs with n ≤ 6 | [round-4/H3](round-4/H3/README.md) |
 | **Theorem Z** | G connected, n ≥ 3, trivial vicinal preorder ⇒ H²₋₂ = 0 over every field (covers every C_n with n ≥ 5) | L3 candidate + L2 for C₅–C₉ | [round-4/H3](round-4/H3/README.md) |
-| **Block Theorem** | for every graph and field, dim H²₋₂ = Σ edge blocks D + Σ vertex blocks S + leaf blocks L + triangle blocks T, each a tiny explicit system | L3 candidate; L2 for every block of the five holdout graphs and 14 boundary graphs; L1 = full system on all 1,253 graphs with n ≤ 7 | [round-5/H3](round-5/H3/README.md) |
-| **Theorem F** | closed formula over ℚ and every F_p, p ≥ 5: dim = #{balanced edges} + Σσ(y) + λ + Σ max(0, f − 1) | L3 candidate; L1 on 1,252 + 439 graphs | [round-5/H3](round-5/H3/README.md) |
-| **Theorems B2, B3** | closed formulas for the edge blocks in characteristics 2 and 3 | L3 candidate; L1 on 20,457 edge blocks | [round-5/H3](round-5/H3/README.md) |
-| **Theorem J** | for every graph, dim over F_p = dim over ℚ for all p ≥ 5; the jumps at 2 and 3 are named block by block | L3 candidate | [round-5/H3](round-5/H3/README.md) |
+| **Block Theorem** | for every graph and field, dim H²₋₂ = Σ edge blocks D + Σ vertex blocks S + leaf blocks L + triangle blocks T, each a tiny explicit system | L3; L2 for every block of the five holdout graphs and 14 boundary graphs; L1 = full system on all 1,253 graphs with n ≤ 7 | [round-5/H3](round-5/H3/README.md) |
+| **Theorem F** | closed formula over ℚ and every F_p, p ≥ 5: dim = #{balanced edges} + Σσ(y) + λ + Σ max(0, f − 1) | L3; L1 on 1,252 + 439 graphs | [round-5/H3](round-5/H3/README.md) |
+| **Theorems B2, B3** | closed formulas for the edge blocks in characteristics 2 and 3 | L3; L1 on 20,457 edge blocks | [round-5/H3](round-5/H3/README.md) |
+| **Theorem J** | for every graph, dim over F_p = dim over ℚ for all p ≥ 5; the jumps at 2 and 3 are named block by block | L3 | [round-5/H3](round-5/H3/README.md) |
 | **Families** | paths P_n (n ≥ 5): 4, or 6 in char 2; K_n: n(n+1)/2, except K₃ = 9 and K₄ = 20 in char 3 | L3 candidate (corollaries of the Block Theorem); L2 for P₅, K₃, K₄ | [round-5/H3](round-5/H3/README.md) |
 
 ## Final answers to the holdout
@@ -80,7 +110,7 @@ Proof levels follow Menet's protocol:
 | Problem | Answer | Home |
 |---|---|---|
 | **All, as one answer sheet** | the timestamped submission bundle | [round-5/SUBMISSION.md](round-5/SUBMISSION.md) |
-| Track 1 | 10/10 headline claims replay; CNV-1 closed; P2-1 conceded; four defects in the audit's mutation certificate | [round-1/Track1](round-1/Track1/README.md), [round-2/Track1](round-2/Track1/README.md) |
+| Track 1 | 10/10 headline claims replay; Rule 35 replayed on Linux, Stern correction accepted, four defects in the audit's mutation certificate | [round-1/Track1](round-1/Track1/README.md), [round-2/Track1](round-2/Track1/README.md) |
 | H1 | yes, for every finite simple graph (L4) | [round-2/H1](round-2/H1/README.md) |
 | H2 | SNFs as in the index (L4); dim Der₀ = 16, 13, 13, 13, 18, 11, 12 for H2-1 … H2-7, the same in every characteristic, given by the formula above | [round-1/H2](round-1/H2/README.md), [round-4/H2](round-4/H2/README.md), [round-5/H2](round-5/H2/README.md) |
 | H3 | the table below | [round-1/H3](round-1/H3/README.md), [round-5/H3](round-5/H3/README.md) |
@@ -245,7 +275,7 @@ The vicinal preorder w ≼ u ⇔ N(w)∖{u} ⊆ N(u) appears in every problem:
 ## What is not done
 
 - **Lean coverage.** Lean covers:
-  - H1 in full;
+  - H1 decomposition and uniqueness, with the dimension formula deduced on paper,
   - the H2 Smith forms in full;
   - the combinatorial cores of H4 and of the H2 formula.
 
@@ -254,11 +284,7 @@ The vicinal preorder w ≼ u ⇔ N(w)∖{u} ⊆ N(u) appears in every problem:
   - the H2 Der₀ formula;
   - Lemmas 0–3\* and Theorem A of H4.
 
-  Each would need a Lean model of n_G and its cochains over ℤ and over fields. These are prose proofs (L3
-  candidates), backed by Encabulator certificates and exhaustive own-code checks.
-- **The independent audit.** Our referee pass is a self-audit. L3 proper needs the benchmark authors' pass.
-- **The sealed answer key.** It is released after the bundle is received (protocol §1.3). We will then check it
-  against the commitment `1ea83266…995c` and compare every entry.
+  Each would need a Lean model of n_G and its cochains over ℤ and over fields. Menet reviewed these arguments as prose proofs. Their full formalization remains open.
 
 ## Integrity checks
 
@@ -292,16 +318,25 @@ Each round folder has:
 - its scripts in `code/`;
 - a `MANIFEST.sha256` and a `TIMESTAMP_UTC`.
 
-**Encabulator calls logged:**
+### Encabulator request counts
 
-| Round | Calls |
-|---|---|
-| 1 | 15,812 |
-| 2 | 2,209 |
-| 3 | 6,132 |
-| 4 | 12,778 (plus 608 in a failed first attempt, kept) |
-| 5 | 1,235 (540 for H3 blocks, 695 in the referee pass) |
-| **All** | **38,166** |
+The following recount supersedes the original 38,166 figure in the
+[sealed index](round-5/audit/encabulator_calls_index.txt). Each `tools/call` request counts once,
+including retries and error responses. “Aborted” covers filenames containing `_aborted_` and the
+`failed_first_profile_attempt` directory. “Other” counts handshakes and non-tool methods.
+The round is the archive location, so round 4 includes an aborted round 3 run.
+
+| Archive | Regular tool requests | Aborted tool requests | All tool requests | Other | JSONL records |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| round-1 | 9,524 | 6,260 | 15,784 | 28 | 15,812 |
+| round-2 | 2,179 | 0 | 2,179 | 30 | 2,209 |
+| round-3 | 6,127 | 0 | 6,127 | 5 | 6,132 |
+| round-4 | 12,770 | 1,987 | 14,757 | 14 | 14,771 |
+| round-5 | 1,235 | 0 | 1,235 | 2 | 1,237 |
+| Total | 31,835 | 8,247 | 40,082 | 79 | 40,161 |
+
+`python3 verify_repo.py` recounts the methods and checks this table against the logs.
+On Windows, use a fresh checkout to preserve the original line endings of the five rounds.
 
 ## Re-running
 

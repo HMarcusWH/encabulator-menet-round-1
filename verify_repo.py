@@ -8,10 +8,13 @@ It checks that:
   2. every .json file parses, and every line of every .jsonl call log parses;
   3. every .py script compiles;
   4. each round's MANIFEST.sha256 lists exactly the round's files, and every hash matches;
-  5. each round has a TIMESTAMP_UTC.
+  5. each round has a TIMESTAMP_UTC;
+  6. the README counts agree with the archived JSON-RPC requests.
 
 It does not re-run any mathematics. For that, see "Re-running" in README.md.
 """
+import argparse
+from pathlib import Path
 import hashlib
 import json
 import os
@@ -32,7 +35,46 @@ def repo_files():
     return sorted(out)
 
 
+def transcript_counts(files, problems):
+    # Attribute requests to the directory holding the receipt, even when
+    # a later round preserves an earlier aborted run.
+    counts = {r: [0, 0, 0] for r in ROUNDS}
+    for path in files:
+        r = path.split("/")[0]
+        if not path.endswith(".jsonl"):
+            continue
+        abandoned = "_aborted_" in path or "/failed_first_profile_attempt/" in path
+        with open(path, encoding="utf-8") as log:
+            for i, line in enumerate(log, 1):
+                if not line.strip():
+                    continue
+                try:
+                    record = json.loads(line)
+                    if r in counts:
+                        method = record["request"]["method"]
+                        if not isinstance(method, str) or not method:
+                            raise ValueError("missing method")
+                        column = int(abandoned) if method == "tools/call" else 2
+                        counts[r][column] += 1
+                except (ValueError, KeyError, TypeError) as e:
+                    problems.append(f"invalid JSONL {path} line {i}: {e}")
+                    break
+    return counts
+
+
+def count_table(counts):
+    rows = [(r, *values) for r, values in counts.items()]
+    rows.append(("Total", *map(sum, zip(*counts.values()))))
+    return "\n".join(
+        f"| {r} | {regular:,} | {aborted:,} | {regular + aborted:,} | {other:,} | {regular + aborted + other:,} |"
+        for r, regular, aborted, other in rows
+    )
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--key", type=lambda value: Path(value).resolve(), help="check the original answer key bytes")
+    args = parser.parse_args()
     os.chdir(ROOT)
     files = repo_files()
     problems = []
@@ -49,7 +91,23 @@ def main():
             if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f), target))):
                 problems.append(f"broken link in {f}: {m.group(1)}")
 
-    n_json = n_lines = n_py = 0
+    counts = transcript_counts(files, problems)
+    table = count_table(counts)
+    print(table)
+    with open("README.md", encoding="utf-8") as readme:
+        if table not in readme.read():
+            problems.append("README transcript counts differ from the logs")
+    if args.key:
+        try:
+            digest = hashlib.sha256(args.key.read_bytes()).hexdigest()
+        except OSError as exc:
+            parser.error(str(exc))
+        if digest != "1ea83266762ff09c6df82f125ec7eff18cd6c643be3da28dd3275eb694bc995c":
+            problems.append("answer key differs from the pre-submission commitment")
+        else:
+            print("Answer key matches the SHA-256 commitment")
+
+    n_json = n_py = 0
     for f in files:
         if f.endswith(".json"):
             n_json += 1
@@ -57,15 +115,6 @@ def main():
                 json.load(open(f, encoding="utf-8"))
             except ValueError as e:
                 problems.append(f"invalid JSON {f}: {e}")
-        elif f.endswith(".jsonl"):
-            for i, line in enumerate(open(f, encoding="utf-8"), 1):
-                if line.strip():
-                    n_lines += 1
-                    try:
-                        json.loads(line)
-                    except ValueError as e:
-                        problems.append(f"invalid JSONL {f} line {i}: {e}")
-                        break
         elif f.endswith(".py"):
             n_py += 1
             try:
@@ -74,7 +123,7 @@ def main():
                 problems.append(f"syntax error {f}: {e}")
 
     for r in ROUNDS:
-        mpath = os.path.join(r, "MANIFEST.sha256")
+        mpath = f"{r}/MANIFEST.sha256"
         if not os.path.exists(os.path.join(r, "TIMESTAMP_UTC")):
             problems.append(f"{r}: no TIMESTAMP_UTC")
         listed = {}
@@ -92,7 +141,7 @@ def main():
             if os.path.exists(fp) and hashlib.sha256(open(fp, "rb").read()).hexdigest() != h:
                 problems.append(f"{r}: hash mismatch: {p}")
 
-    print(f"{len(files)} files; {n_json} JSON; {n_lines} logged calls/lines in JSONL; {n_py} scripts; "
+    print(f"{len(files)} files; {n_json} JSON; {n_py} scripts; "
           f"{len(ROUNDS)} manifests")
     for p in problems:
         print("PROBLEM:", p)
